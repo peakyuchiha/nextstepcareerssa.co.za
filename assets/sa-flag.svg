@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 90 60" role="img" aria-label="Flag of South Africa">
+  <title>Flag of South Africa</title>
+  <!-- Background bands -->
+  <rect width="90" height="30" fill="#DE3831"/>
+  <rect y="30" width="90" height="30" fill="#002395"/>
+  <!-- Pall (Y) drawn as 3 stacked strokes from widest to narrowest -->
+  <g fill="none" stroke-linejoin="miter" stroke-linecap="butt">
+    <path d="M0,0 L30,30 L90,30 M0,60 L30,30" stroke="#FFFFFF" stroke-width="20"/>
+    <path d="M0,0 L30,30 L90,30 M0,60 L30,30" stroke="#FFB612" stroke-width="12"/>
+    <path d="M0,0 L30,30 L90,30 M0,60 L30,30" stroke="#007A4D" stroke-width="6"/>
+  </g>
+  <!-- Black hoist triangle on top -->
+  <polygon points="0,0 30,30 0,60" fill="#000000"/>
+</svg>
