@@ -1,0 +1,1739 @@
+<!DOCTYPE html>
+<html lang="en-ZA" data-theme="light">
+<head>
+  <!-- ═══════════════════════════════════════════════════════
+       NEXTSTEP CAREERS SA — index.html  |  v4.0 Enhanced
+       Light/Dark Mode · AI Edge · Hustles · Creator Economy
+       Enhanced Dock · Request CV Draft CTA
+  ════════════════════════════════════════════════════════ -->
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0"/>
+  <meta http-equiv="X-UA-Compatible" content="IE=edge"/>
+
+  <!-- SEO -->
+  <title>NextStep Careers SA | Jobs, Learnerships & Bursaries in South Africa 2026</title>
+  <meta name="description" content="NextStep Careers SA — South Africa's leading career portal. Find government jobs, learnerships, bursaries, AI job tools, digital hustles and free certifications across all nine provinces."/>
+  <meta name="keywords" content="jobs South Africa, matric jobs, learnerships 2026, government vacancies, bursaries South Africa, SETA learnerships, free courses SA, AI job search SA, digital hustles SA, NextStep Careers"/>
+  <meta name="author" content="NextStep Careers SA"/>
+  <meta name="robots" content="index, follow"/>
+  <link rel="canonical" href="https://www.nextstepcareers.co.za/"/>
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website"/>
+  <meta property="og:url" content="https://www.nextstepcareers.co.za/"/>
+  <meta property="og:title" content="NextStep Careers SA | Jobs & Opportunities for South Africans"/>
+  <meta property="og:description" content="Discover government jobs, learnerships, bursaries, AI job tools and digital hustles across South Africa. Built for matriculants and young job seekers."/>
+  <meta property="og:image" content="https://www.nextstepcareers.co.za/assets/og-cover.png"/>
+  <meta name="twitter:card" content="summary_large_image"/>
+  <meta name="geo.region" content="ZA"/>
+  <meta name="language" content="en-ZA"/>
+  <link rel="icon" href="favicon.ico" type="image/x-icon"/>
+
+  <!-- Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-XXXXXXXXXX');
+  </script>
+
+  <!-- Google AdSense -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXXX" crossorigin="anonymous"></script>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700&family=IBM+Plex+Sans:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+
+  <style>
+    /* ═══════════════════════════════════════════════════════════
+       DESIGN TOKENS — LIGHT MODE (default)
+    ══════════════════════════════════════════════════════════ */
+    :root {
+      /* SA Brand */
+      --green:        #007A4D;
+      --green-dark:   #005A38;
+      --green-light:  #E6F4EF;
+      --green-mid:    #00A366;
+      --gold:         #FFB612;
+      --gold-dark:    #D4900A;
+      --gold-pale:    #FFF8E6;
+      --navy:         #003366;
+      --navy-mid:     #004B99;
+      --red:          #DE3831;
+
+      /* Light mode surfaces */
+      --bg:           #F4F7FA;
+      --surface:      #FFFFFF;
+      --surface-alt:  #F0F4F8;
+      --border:       #D1D9E0;
+      --border-soft:  #E8EEF4;
+
+      /* Light mode text */
+      --text-primary:   #0F1923;
+      --text-secondary: #3A4A5C;
+      --text-muted:     #6B7A8D;
+      --text-inverse:   #FFFFFF;
+
+      /* Shadows — light */
+      --shadow-sm: 0 1px 4px rgba(0,0,0,0.07), 0 1px 2px rgba(0,0,0,0.04);
+      --shadow-md: 0 4px 16px rgba(0,0,0,0.09), 0 2px 6px rgba(0,0,0,0.05);
+      --shadow-lg: 0 12px 40px rgba(0,0,0,0.11), 0 4px 12px rgba(0,0,0,0.06);
+
+      /* Dock */
+      --dock-bg:      rgba(255,255,255,0.75);
+      --dock-border:  rgba(0,0,0,0.10);
+      --dock-bubble:  #FFFFFF;
+      --dock-shadow:  0 8px 32px rgba(0,0,0,0.15), 0 2px 8px rgba(0,0,0,0.08);
+      --dock-label:   #6B7A8D;
+      --dock-active-lbl: #007A4D;
+
+      /* Kebab dropdown */
+      --kebab-bg:     rgba(255,255,255,0.96);
+      --kebab-item:   #0F1923;
+      --kebab-hover:  #F0F4F8;
+
+      /* Typography */
+      --font-display: 'Source Serif 4', Georgia, serif;
+      --font-body:    'IBM Plex Sans', system-ui, sans-serif;
+      --font-mono:    'IBM Plex Mono', monospace;
+
+      /* Layout */
+      --max-w:        1200px;
+      --dock-h:       80px;
+      --header-h:     64px;
+      --ease:         cubic-bezier(0.4, 0, 0.2, 1);
+      --ease-spring:  cubic-bezier(0.34, 1.56, 0.64, 1);
+      --radius:       12px;
+    }
+
+    /* ═══════════════════════════════════════════════════════════
+       DARK MODE TOKENS
+    ══════════════════════════════════════════════════════════ */
+    [data-theme="dark"] {
+      --bg:           #0D1117;
+      --surface:      #161B22;
+      --surface-alt:  #1C2128;
+      --border:       #30363D;
+      --border-soft:  #21262D;
+
+      --text-primary:   #E6EDF3;
+      --text-secondary: #8B949E;
+      --text-muted:     #6E7681;
+      --text-inverse:   #0D1117;
+
+      --shadow-sm: 0 1px 4px rgba(0,0,0,0.4);
+      --shadow-md: 0 4px 16px rgba(0,0,0,0.5);
+      --shadow-lg: 0 12px 40px rgba(0,0,0,0.6);
+
+      --dock-bg:      rgba(22,27,34,0.82);
+      --dock-border:  rgba(255,255,255,0.08);
+      --dock-bubble:  #21262D;
+      --dock-shadow:  0 8px 32px rgba(0,0,0,0.5), 0 2px 8px rgba(0,0,0,0.3);
+      --dock-label:   #8B949E;
+      --dock-active-lbl: #00C37A;
+
+      --kebab-bg:     rgba(22,27,34,0.97);
+      --kebab-item:   #E6EDF3;
+      --kebab-hover:  #21262D;
+
+      --green:        #00C37A;
+      --green-light:  rgba(0,195,122,0.10);
+      --green-mid:    #00A366;
+      --navy:         #4D8ECC;
+      --navy-mid:     #6BA3D6;
+    }
+
+    /* ═══════════════════════════════════════════════════════════
+       RESET & BASE
+    ══════════════════════════════════════════════════════════ */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; font-size: 16px; }
+    body {
+      font-family: var(--font-body);
+      background: var(--bg);
+      color: var(--text-primary);
+      line-height: 1.65;
+      padding-bottom: calc(var(--dock-h) + 16px);
+      -webkit-font-smoothing: antialiased;
+      transition: background 0.3s var(--ease), color 0.3s var(--ease);
+      overflow-x: hidden;
+    }
+    a { color: inherit; text-decoration: none; }
+    img { display: block; max-width: 100%; }
+    ul { list-style: none; }
+    button { border: none; background: none; cursor: pointer; font-family: inherit; }
+
+    /* Utility */
+    .container { max-width: var(--max-w); margin: 0 auto; padding: 0 20px; }
+    .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+
+    /* ═══════════════════════════════════════════════════════════
+       GOV BANNER
+    ══════════════════════════════════════════════════════════ */
+    .gov-banner {
+      background: var(--navy);
+      color: rgba(255,255,255,0.88);
+      font-size: 0.72rem; font-weight: 500;
+      letter-spacing: 0.05em; text-align: center;
+      padding: 7px 20px;
+      display: flex; align-items: center; justify-content: center; gap: 8px;
+    }
+    [data-theme="dark"] .gov-banner { background: #0A0F1A; }
+    .flag-strip { display: flex; gap: 3px; align-items: center; }
+    .flag-strip span { display: inline-block; width: 8px; height: 8px; border-radius: 50%; }
+    .fs-green { background: #007A4D; }
+    .fs-gold  { background: #FFB612; }
+    .fs-red   { background: #DE3831; }
+    .fs-black { background: #1A1A1A; }
+    .fs-blue  { background: #004B99; }
+
+    /* ═══════════════════════════════════════════════════════════
+       SITE HEADER
+    ══════════════════════════════════════════════════════════ */
+    .site-header {
+      position: sticky; top: 0; z-index: 900;
+      background: rgba(255,255,255,0.85);
+      backdrop-filter: blur(20px) saturate(180%);
+      -webkit-backdrop-filter: blur(20px) saturate(180%);
+      border-bottom: 1px solid var(--border-soft);
+      box-shadow: 0 1px 0 rgba(0,0,0,0.05), 0 4px 20px rgba(0,0,0,0.04);
+      transition: background 0.3s var(--ease), box-shadow 0.3s var(--ease);
+    }
+    [data-theme="dark"] .site-header {
+      background: rgba(22,27,34,0.88);
+      border-bottom-color: var(--border);
+    }
+    .header-inner {
+      display: flex; align-items: center;
+      justify-content: space-between;
+      height: 68px; gap: 12px;
+    }
+
+    /* Logo */
+    .site-logo { display: flex; align-items: center; gap: 11px; flex-shrink: 0; }
+    .logo-emblem {
+      width: 40px; height: 40px; border-radius: 8px;
+      background: linear-gradient(135deg, var(--green) 0%, var(--green-dark) 100%);
+      display: flex; align-items: center; justify-content: center; flex-shrink: 0;
+    }
+    [data-theme="dark"] .logo-emblem { background: linear-gradient(135deg, #00C37A 0%, #007A4D 100%); }
+    .logo-emblem svg { width: 22px; height: 22px; fill: none; stroke: #fff; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+    .logo-text { line-height: 1.2; }
+    .logo-text strong { display: block; font-family: var(--font-display); font-size: 1.05rem; font-weight: 700; color: var(--text-primary); letter-spacing: -0.01em; }
+    .logo-text span   { font-size: 0.62rem; font-weight: 600; color: var(--green); letter-spacing: 0.09em; text-transform: uppercase; }
+
+    /* Desktop nav — Modern pill style */
+    .desktop-nav { display: none; }
+    @media (min-width: 768px) {
+      .desktop-nav {
+        display: flex; align-items: center; gap: 1px;
+        background: var(--surface-alt);
+        border: 1px solid var(--border);
+        border-radius: 12px;
+        padding: 4px;
+      }
+      .desktop-nav a {
+        font-size: 0.8rem; font-weight: 500;
+        color: var(--text-secondary);
+        padding: 6px 13px; border-radius: 9px;
+        transition: color 0.18s var(--ease), background 0.18s var(--ease), box-shadow 0.18s var(--ease);
+        position: relative; white-space: nowrap;
+        letter-spacing: -0.01em;
+      }
+      .desktop-nav a:hover {
+        color: var(--text-primary);
+        background: var(--surface);
+        box-shadow: 0 1px 4px rgba(0,0,0,0.07);
+      }
+      .desktop-nav a.active {
+        color: var(--green);
+        background: var(--surface);
+        font-weight: 700;
+        box-shadow: 0 1px 4px rgba(0,0,0,0.09);
+      }
+      /* Dot indicator on active item */
+      .desktop-nav a.active::after {
+        content: ''; position: absolute; bottom: 4px; left: 50%; transform: translateX(-50%);
+        width: 4px; height: 4px; border-radius: 50%; background: var(--green);
+      }
+      /* New badge on Academy link */
+      .desktop-nav a[href="academy.html"]::before {
+        content: 'NEW';
+        position: absolute; top: 1px; right: 2px;
+        background: var(--red); color: #fff;
+        font-size: 0.42rem; font-weight: 700; letter-spacing: 0.08em;
+        padding: 1px 3px; border-radius: 3px; line-height: 1.4;
+      }
+    }
+
+    /* Header right controls */
+    .header-controls { display: flex; align-items: center; gap: 10px; flex-shrink: 0; }
+
+    /* Theme toggle button */
+    .theme-toggle {
+      width: 36px; height: 36px; border-radius: 8px;
+      background: var(--surface-alt);
+      border: 1.5px solid var(--border);
+      color: var(--text-secondary);
+      display: flex; align-items: center; justify-content: center;
+      cursor: pointer; transition: all 0.2s var(--ease);
+      font-size: 1rem;
+    }
+    .theme-toggle:hover { border-color: var(--green); color: var(--green); transform: rotate(20deg); }
+    .theme-toggle .icon-sun  { display: none; }
+    .theme-toggle .icon-moon { display: block; }
+    [data-theme="dark"] .theme-toggle .icon-sun  { display: block; }
+    [data-theme="dark"] .theme-toggle .icon-moon { display: none; }
+
+    /* Request CV Draft button — hero CTA in header */
+    .btn-cv-draft {
+      display: inline-flex; align-items: center; gap: 7px;
+      background: linear-gradient(135deg, var(--gold) 0%, var(--gold-dark) 100%);
+      color: #1A1200;
+      font-size: 0.8rem; font-weight: 700;
+      padding: 8px 16px; border-radius: 8px;
+      letter-spacing: 0.01em;
+      transition: all 0.22s var(--ease);
+      white-space: nowrap;
+      box-shadow: 0 2px 8px rgba(212,144,10,0.3);
+    }
+    .btn-cv-draft:hover { transform: translateY(-2px); box-shadow: 0 6px 20px rgba(212,144,10,0.4); }
+    .btn-cv-draft svg { width: 14px; height: 14px; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; }
+
+    /* Browse jobs (outline) */
+    .btn-browse {
+      display: inline-flex; align-items: center; gap: 6px;
+      background: transparent;
+      border: 1.5px solid var(--border);
+      color: var(--text-secondary);
+      font-size: 0.8rem; font-weight: 600;
+      padding: 8px 16px; border-radius: 8px;
+      transition: all 0.2s var(--ease);
+    }
+    .btn-browse:hover { border-color: var(--green); color: var(--green); }
+    @media (max-width: 580px) { .btn-browse { display: none; } }
+
+    /* ═══════════════════════════════════════════════════════════
+       HERO SECTION
+    ══════════════════════════════════════════════════════════ */
+    .hero {
+      background: linear-gradient(160deg, var(--navy) 0%, #004B99 48%, #005A38 100%);
+      color: #fff; padding: 68px 0 90px;
+      position: relative; overflow: hidden;
+    }
+    [data-theme="dark"] .hero {
+      background: linear-gradient(160deg, #080D14 0%, #0D1F3A 48%, #071A12 100%);
+    }
+    .hero::before {
+      content: ''; position: absolute; inset: 0;
+      background-image: linear-gradient(rgba(255,255,255,0.035) 1px,transparent 1px), linear-gradient(90deg,rgba(255,255,255,0.035) 1px,transparent 1px);
+      background-size: 44px 44px; pointer-events: none;
+    }
+    .hero-flag-bar { position: absolute; top: 0; left: 0; right: 0; height: 5px; display: flex; }
+    .hero-flag-bar span { flex: 1; }
+    .hero-flag-bar span:nth-child(1) { background: #007A4D; }
+    .hero-flag-bar span:nth-child(2) { background: #FFB612; }
+    .hero-flag-bar span:nth-child(3) { background: #DE3831; }
+    .hero-flag-bar span:nth-child(4) { background: #fff; }
+    .hero-flag-bar span:nth-child(5) { background: #004B99; }
+
+    /* Radial glow overlay */
+    .hero::after {
+      content: ''; position: absolute;
+      top: -30%; right: -10%;
+      width: 600px; height: 600px;
+      background: radial-gradient(circle, rgba(0,195,122,0.12) 0%, transparent 70%);
+      pointer-events: none;
+    }
+
+    .hero-content { position: relative; z-index: 1; text-align: center; max-width: 760px; margin: 0 auto; }
+
+    .hero-badge {
+      display: inline-flex; align-items: center; gap: 7px;
+      background: rgba(255,182,18,0.16); border: 1px solid rgba(255,182,18,0.4);
+      color: var(--gold); font-size: 0.73rem; font-weight: 700;
+      letter-spacing: 0.1em; text-transform: uppercase;
+      padding: 5px 14px; border-radius: 20px; margin-bottom: 22px;
+      animation: fadeInDown 0.6s var(--ease) both;
+    }
+
+    .hero h1 {
+      font-family: var(--font-display);
+      font-size: clamp(2rem, 5.5vw, 3.4rem);
+      font-weight: 700; line-height: 1.12;
+      letter-spacing: -0.02em; margin-bottom: 20px;
+      animation: fadeInDown 0.6s var(--ease) 0.1s both;
+    }
+    .hero h1 .accent { color: var(--gold); }
+
+    .hero-sub {
+      font-size: clamp(0.95rem, 2vw, 1.1rem);
+      color: rgba(255,255,255,0.75);
+      max-width: 560px; margin: 0 auto 38px;
+      line-height: 1.7;
+      animation: fadeInDown 0.6s var(--ease) 0.2s both;
+    }
+
+    /* Search bar */
+    .hero-search {
+      background: #fff; border-radius: 12px;
+      display: flex; overflow: hidden;
+      box-shadow: 0 8px 36px rgba(0,0,0,0.28);
+      max-width: 680px; margin: 0 auto 30px;
+      animation: fadeInUp 0.6s var(--ease) 0.3s both;
+    }
+    [data-theme="dark"] .hero-search { background: var(--surface); border: 1px solid var(--border); }
+    .search-field {
+      flex: 1; display: flex; align-items: center; padding: 0 18px; gap: 10px;
+      border-right: 1px solid var(--border-soft);
+    }
+    .search-field svg { width: 18px; height: 18px; flex-shrink: 0; fill: none; stroke: var(--text-muted); stroke-width: 2; stroke-linecap: round; }
+    .search-field input {
+      border: none; outline: none; font-family: var(--font-body);
+      font-size: 0.95rem; color: var(--text-primary); width: 100%; padding: 16px 0;
+      background: transparent;
+    }
+    .search-field input::placeholder { color: var(--text-muted); }
+    .search-location { display: none; }
+    @media (min-width: 520px) {
+      .search-location {
+        display: flex; align-items: center; padding: 0 14px; gap: 7px;
+        border-right: 1px solid var(--border-soft); flex-shrink: 0;
+      }
+      .search-location svg { width: 15px; height: 15px; fill: none; stroke: var(--text-muted); stroke-width: 2; stroke-linecap: round; }
+      .search-location select {
+        border: none; outline: none; font-family: var(--font-body);
+        font-size: 0.85rem; color: var(--text-secondary); background: transparent; cursor: pointer; max-width: 130px;
+      }
+    }
+    .search-submit {
+      background: var(--green); color: #fff; font-size: 0.9rem; font-weight: 700;
+      padding: 14px 22px; cursor: pointer; transition: background 0.2s var(--ease); white-space: nowrap;
+      display: flex; align-items: center; gap: 6px;
+    }
+    .search-submit:hover { background: var(--green-dark); }
+    .search-submit svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2.5; stroke-linecap: round; }
+
+    /* Hero stats */
+    .hero-stats { display: flex; justify-content: center; gap: 32px; flex-wrap: wrap; animation: fadeInUp 0.6s var(--ease) 0.4s both; }
+    .hero-stat { text-align: center; }
+    .hero-stat strong { display: block; font-family: var(--font-display); font-size: 1.6rem; font-weight: 700; color: var(--gold); }
+    .hero-stat span   { font-size: 0.72rem; color: rgba(255,255,255,0.62); letter-spacing: 0.06em; text-transform: uppercase; }
+
+    /* ═══════════════════════════════════════════════════════════
+       SECTION WRAPPER PATTERN
+    ══════════════════════════════════════════════════════════ */
+    .section-wrap { padding: 60px 0; }
+    .section-wrap-alt { padding: 60px 0; background: var(--surface-alt); }
+    .section-header { display: flex; align-items: flex-end; justify-content: space-between; margin-bottom: 30px; gap: 16px; flex-wrap: wrap; }
+    .section-eyebrow { font-size: 0.68rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.12em; color: var(--green); margin-bottom: 6px; display: flex; align-items: center; gap: 6px; }
+    .section-eyebrow::before { content: ''; width: 20px; height: 2px; background: var(--green); border-radius: 1px; display: inline-block; }
+    .section-title {
+      font-family: var(--font-display);
+      font-size: clamp(1.4rem, 3.5vw, 1.9rem);
+      font-weight: 700; color: var(--text-primary);
+      letter-spacing: -0.02em; line-height: 1.2;
+    }
+    .section-sub { font-size: 0.92rem; color: var(--text-muted); max-width: 520px; line-height: 1.7; }
+    .section-link {
+      font-size: 0.82rem; font-weight: 700; color: var(--green);
+      display: flex; align-items: center; gap: 4px; white-space: nowrap;
+      transition: gap 0.18s var(--ease);
+    }
+    .section-link:hover { gap: 8px; }
+
+    /* ═══════════════════════════════════════════════════════════
+       ADSENSE SLOTS
+    ══════════════════════════════════════════════════════════ */
+    .ad-slot-wrap { padding: 16px 0; }
+    .ad-slot {
+      background: var(--surface); border: 1px dashed var(--border);
+      border-radius: 10px; padding: 16px; text-align: center;
+      min-height: 90px; display: flex; flex-direction: column;
+      align-items: center; justify-content: center; gap: 6px;
+    }
+    .ad-label { font-size: 0.6rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--text-muted); }
+
+    /* ═══════════════════════════════════════════════════════════
+       CATEGORY GRID
+    ══════════════════════════════════════════════════════════ */
+    .category-grid {
+      display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px;
+    }
+    @media (min-width: 480px) { .category-grid { grid-template-columns: repeat(3, 1fr); } }
+    @media (min-width: 768px) { .category-grid { grid-template-columns: repeat(4, 1fr); } }
+    @media (min-width: 1024px){ .category-grid { grid-template-columns: repeat(5, 1fr); } }
+
+    .category-card {
+      background: var(--surface); border: 1.5px solid var(--border);
+      border-radius: 12px; padding: 20px 16px; text-align: center;
+      cursor: pointer; transition: all 0.22s var(--ease);
+      position: relative; overflow: hidden;
+    }
+    .category-card::before {
+      content: ''; position: absolute; bottom: 0; left: 0; right: 0; height: 3px;
+      background: var(--card-color, var(--green));
+      transform: scaleX(0); transform-origin: left; transition: transform 0.25s var(--ease);
+    }
+    .category-card:hover { border-color: var(--card-color, var(--green)); transform: translateY(-4px); box-shadow: var(--shadow-md); }
+    .category-card:hover::before { transform: scaleX(1); }
+    .cat-icon { width: 48px; height: 48px; border-radius: 12px; background: var(--card-bg, var(--green-light)); display: flex; align-items: center; justify-content: center; margin: 0 auto 12px; color: var(--card-color, var(--green)); }
+    .category-card h3 { font-size: 0.84rem; font-weight: 600; color: var(--text-primary); margin-bottom: 4px; line-height: 1.3; }
+    .category-card p  { font-size: 0.7rem; color: var(--text-muted); font-family: var(--font-mono); }
+
+    /* ═══════════════════════════════════════════════════════════
+       ① AI EDGE SECTION
+    ══════════════════════════════════════════════════════════ */
+    .ai-edge-section { padding: 60px 0; background: var(--surface-alt); }
+    [data-theme="dark"] .ai-edge-section { background: #0A0F1A; }
+
+    .ai-layout {
+      display: grid; grid-template-columns: 1fr; gap: 40px; align-items: start;
+    }
+    @media (min-width: 900px) { .ai-layout { grid-template-columns: 1fr 1fr; gap: 56px; } }
+
+    .fomo-alert {
+      background: rgba(222,56,49,0.08); border: 1px solid rgba(222,56,49,0.22);
+      border-radius: 10px; padding: 14px 18px; margin-bottom: 24px;
+      font-size: 0.86rem; color: #C0392B; display: flex; align-items: flex-start; gap: 10px;
+      line-height: 1.6;
+    }
+    [data-theme="dark"] .fomo-alert { color: #FF7070; background: rgba(222,56,49,0.12); }
+    .fomo-alert .fi { font-size: 1.1rem; flex-shrink: 0; margin-top: 1px; }
+
+    .prompt-list { display: flex; flex-direction: column; gap: 14px; }
+    .prompt-card {
+      background: var(--surface); border: 1.5px solid var(--border);
+      border-radius: 12px; padding: 18px 20px;
+      transition: border-color 0.2s var(--ease), transform 0.2s var(--ease);
+    }
+    .prompt-card:hover { border-color: var(--green); transform: translateX(4px); }
+    .pc-head { display: flex; align-items: center; gap: 10px; margin-bottom: 10px; }
+    .pc-num {
+      width: 26px; height: 26px; border-radius: 6px;
+      background: var(--green-light); color: var(--green);
+      font-size: 0.72rem; font-weight: 700; font-family: var(--font-mono);
+      display: flex; align-items: center; justify-content: center; flex-shrink: 0;
+      border: 1px solid rgba(0,122,77,0.2);
+    }
+    [data-theme="dark"] .pc-num { background: rgba(0,195,122,0.12); color: #00C37A; }
+    .pc-head strong { font-size: 0.86rem; color: var(--text-primary); }
+    .pc-prompt {
+      background: var(--bg); border: 1px solid var(--border);
+      border-radius: 8px; padding: 11px 14px;
+      font-family: var(--font-mono); font-size: 0.76rem;
+      color: var(--green); line-height: 1.65; position: relative;
+    }
+    [data-theme="dark"] .pc-prompt { background: #0D1117; color: #00C37A; }
+    .pc-prompt::before { content: '> '; color: var(--text-muted); }
+    .copy-btn {
+      position: absolute; top: 8px; right: 8px;
+      background: var(--surface); border: 1px solid var(--border);
+      color: var(--text-muted); font-size: 0.62rem; font-weight: 600;
+      padding: 3px 8px; border-radius: 4px; cursor: pointer;
+      font-family: var(--font-body); transition: all 0.15s;
+    }
+    .copy-btn:hover { color: var(--green); border-color: var(--green); }
+
+    /* Compare visual */
+    .compare-visual { display: flex; flex-direction: column; gap: 16px; }
+    .compare-card {
+      background: var(--surface); border: 1.5px solid var(--border);
+      border-radius: 12px; padding: 22px;
+    }
+    .compare-card.cc-bad  { border-color: rgba(222,56,49,0.3); background: rgba(222,56,49,0.04); }
+    .compare-card.cc-good { border-color: rgba(0,122,77,0.3);  background: rgba(0,122,77,0.04); }
+    [data-theme="dark"] .compare-card.cc-bad  { background: rgba(222,56,49,0.07); }
+    [data-theme="dark"] .compare-card.cc-good { background: rgba(0,195,122,0.07); }
+    .cc-label { font-size: 0.66rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 10px; }
+    .compare-card.cc-bad  .cc-label { color: #DE3831; }
+    .compare-card.cc-good .cc-label { color: var(--green); }
+    .cc-number { font-family: var(--font-display); font-size: 2.8rem; line-height: 1; letter-spacing: 0.02em; }
+    .compare-card.cc-bad  .cc-number { color: #DE3831; }
+    .compare-card.cc-good .cc-number { color: var(--green); }
+    .cc-desc { font-size: 0.81rem; color: var(--text-muted); margin-top: 6px; line-height: 1.55; }
+
+    .btn-service {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      background: linear-gradient(135deg, var(--gold) 0%, var(--gold-dark) 100%);
+      color: #1A1200; font-size: 0.92rem; font-weight: 700;
+      padding: 14px 28px; border-radius: 10px; width: 100%;
+      transition: all 0.22s var(--ease);
+      box-shadow: 0 4px 16px rgba(212,144,10,0.3);
+      margin-top: 4px;
+    }
+    .btn-service:hover { transform: translateY(-2px); box-shadow: 0 8px 28px rgba(212,144,10,0.42); }
+    .btn-service svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; }
+
+    /* ═══════════════════════════════════════════════════════════
+       ② DIGITAL HUSTLES SECTION
+    ══════════════════════════════════════════════════════════ */
+    .hustles-section { padding: 60px 0; background: var(--bg); }
+    .hustle-grid {
+      display: grid; grid-template-columns: 1fr; gap: 16px; margin-top: 32px;
+    }
+    @media (min-width: 560px) { .hustle-grid { grid-template-columns: 1fr 1fr; } }
+    @media (min-width: 900px) { .hustle-grid { grid-template-columns: repeat(3, 1fr); } }
+
+    .hustle-card {
+      background: var(--surface); border: 1.5px solid var(--border);
+      border-radius: 14px; padding: 24px;
+      transition: all 0.22s var(--ease); position: relative; overflow: hidden;
+    }
+    .hustle-card::after {
+      content: ''; position: absolute; bottom: 0; left: 0; right: 0; height: 3px;
+      background: var(--hc-accent, var(--green));
+      transform: scaleX(0); transform-origin: left; transition: transform 0.25s var(--ease);
+    }
+    .hustle-card:hover { transform: translateY(-5px); box-shadow: var(--shadow-md); border-color: var(--hc-accent, var(--green)); }
+    .hustle-card:hover::after { transform: scaleX(1); }
+    .hc-icon { width: 52px; height: 52px; border-radius: 14px; display: flex; align-items: center; justify-content: center; margin-bottom: 14px; background: var(--hc-bg, var(--green-light)); color: var(--hc-accent, var(--green)); }
+    .hc-earn { font-family: var(--font-mono); font-size: 0.7rem; font-weight: 600; color: var(--hc-accent, var(--green)); background: var(--hc-bg, var(--green-light)); border: 1px solid var(--hc-border, rgba(0,122,77,0.2)); padding: 3px 9px; border-radius: 20px; display: inline-block; margin-bottom: 10px; }
+    .hustle-card h3 { font-size: 0.96rem; font-weight: 700; color: var(--text-primary); margin-bottom: 7px; }
+    .hustle-card p  { font-size: 0.82rem; color: var(--text-muted); line-height: 1.65; margin-bottom: 14px; }
+    .hc-cta { font-size: 0.78rem; font-weight: 700; color: var(--hc-accent, var(--green)); display: flex; align-items: center; gap: 4px; transition: gap 0.18s var(--ease); }
+    .hustle-card:hover .hc-cta { gap: 8px; }
+
+    /* ═══════════════════════════════════════════════════════════
+       ③ CREATOR ECONOMY SECTION
+    ══════════════════════════════════════════════════════════ */
+    .creator-section { padding: 60px 0; background: var(--surface-alt); }
+    [data-theme="dark"] .creator-section { background: #0A0F1A; }
+
+    .creator-layout {
+      display: grid; grid-template-columns: 1fr; gap: 40px; align-items: center; margin-top: 32px;
+    }
+    @media (min-width: 900px) { .creator-layout { grid-template-columns: 1fr 1fr; } }
+
+    /* Phone mockup */
+    .phone-wrap { display: flex; justify-content: center; }
+    .phone-frame {
+      width: 220px; background: var(--surface); border: 2px solid var(--border);
+      border-radius: 36px; padding: 12px; box-shadow: var(--shadow-lg);
+    }
+    .phone-notch { width: 72px; height: 20px; border-radius: 10px; background: var(--bg); margin: 0 auto 10px; }
+    .phone-screen { background: var(--bg); border-radius: 26px; padding: 14px 12px; min-height: 300px; display: flex; flex-direction: column; gap: 10px; }
+    .ps-hdr { display: flex; align-items: center; gap: 8px; margin-bottom: 4px; }
+    .ps-av { width: 30px; height: 30px; border-radius: 50%; background: linear-gradient(135deg, var(--green) 0%, var(--green-dark) 100%); font-size: 0.9rem; display: flex; align-items: center; justify-content: center; }
+    .ps-name { font-size: 0.7rem; color: var(--text-primary); font-weight: 700; }
+    .ps-handle { font-size: 0.58rem; color: var(--text-muted); }
+    .ps-thumb { background: linear-gradient(160deg, rgba(0,122,77,0.15) 0%, rgba(0,51,102,0.1) 100%); border: 1px solid var(--border); border-radius: 10px; padding: 16px; text-align: center; }
+    .ps-play { display: flex; align-items: center; justify-content: center; color: var(--text-secondary); margin-bottom: 5px; }
+    .ps-thumb-lbl { font-size: 0.6rem; color: var(--text-muted); line-height: 1.4; }
+    .ps-stats { display: flex; gap: 6px; }
+    .ps-stat { flex: 1; background: var(--surface); border-radius: 7px; padding: 7px; text-align: center; border: 1px solid var(--border); }
+    .ps-stat strong { display: block; font-size: 0.86rem; color: var(--green); font-family: var(--font-mono); }
+    .ps-stat small  { font-size: 0.55rem; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.04em; }
+    .ps-quote { background: var(--green-light); border-left: 3px solid var(--green); border-radius: 0 8px 8px 0; padding: 8px 10px; font-size: 0.64rem; color: var(--text-secondary); line-height: 1.5; }
+    [data-theme="dark"] .ps-quote { background: rgba(0,195,122,0.1); }
+    .ps-quote strong { color: var(--green); }
+
+    /* Creator steps */
+    .creator-steps { display: flex; flex-direction: column; gap: 18px; }
+    .cs-row { display: flex; gap: 16px; align-items: flex-start; padding-bottom: 18px; border-bottom: 1px solid var(--border-soft); }
+    .cs-row:last-child { border-bottom: none; padding-bottom: 0; }
+    .cs-num { width: 34px; height: 34px; border-radius: 9px; background: var(--green-light); color: var(--green); font-family: var(--font-mono); font-size: 0.78rem; font-weight: 700; display: flex; align-items: center; justify-content: center; flex-shrink: 0; border: 1px solid rgba(0,122,77,0.2); }
+    [data-theme="dark"] .cs-num { background: rgba(0,195,122,0.12); color: #00C37A; }
+    .cs-body strong { display: block; font-size: 0.88rem; color: var(--text-primary); margin-bottom: 3px; }
+    .cs-body p { font-size: 0.81rem; color: var(--text-muted); line-height: 1.6; margin: 0; }
+    .platform-pills { display: flex; gap: 5px; margin-top: 6px; flex-wrap: wrap; }
+    .pill { font-size: 0.62rem; font-weight: 700; padding: 2px 8px; border-radius: 4px; letter-spacing: 0.05em; }
+    .pill-tt  { background: rgba(254,44,85,0.10); color: #FE2C55; }
+    .pill-yt  { background: rgba(255,0,0,0.09); color: #CC0000; }
+    [data-theme="dark"] .pill-yt { color: #FF4444; }
+    .pill-li  { background: rgba(0,119,181,0.10); color: #0077B5; }
+
+    /* ═══════════════════════════════════════════════════════════
+       LATEST JOBS (API-fed)
+    ══════════════════════════════════════════════════════════ */
+    .jobs-loading { display: flex; flex-direction: column; gap: 12px; }
+    .job-skeleton { background: var(--surface); border: 1.5px solid var(--border); border-radius: 12px; padding: 20px; display: flex; gap: 16px; }
+    .sk-logo { width: 48px; height: 48px; border-radius: 9px; background: var(--border); flex-shrink: 0; animation: pulse 1.4s ease-in-out infinite; }
+    .sk-lines { flex: 1; display: flex; flex-direction: column; gap: 8px; }
+    .sk-line { height: 11px; border-radius: 4px; background: var(--border); animation: pulse 1.4s ease-in-out infinite; }
+    .sk-line.w60 { width: 60%; } .sk-line.w80 { width: 80%; } .sk-line.w40 { width: 40%; animation-delay: 0.2s; }
+
+    #jobs-container { display: flex; flex-direction: column; gap: 12px; }
+    .job-card {
+      background: var(--surface); border: 1.5px solid var(--border);
+      border-radius: 12px; padding: 18px 20px;
+      display: flex; gap: 16px; align-items: flex-start;
+      cursor: pointer; transition: all 0.2s var(--ease);
+      animation: fadeInUp 0.4s var(--ease) both;
+    }
+    .job-card:hover { border-color: var(--green); box-shadow: var(--shadow-md); transform: translateX(3px); }
+    .job-logo { width: 48px; height: 48px; border-radius: 9px; background: var(--green-light); display: flex; align-items: center; justify-content: center; flex-shrink: 0; color: var(--green); }
+    .job-info { flex: 1; min-width: 0; }
+    .job-title { font-size: 0.94rem; font-weight: 700; color: var(--text-primary); margin-bottom: 2px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .job-company { font-size: 0.78rem; color: var(--text-secondary); margin-bottom: 8px; }
+    .job-tags { display: flex; flex-wrap: wrap; gap: 5px; }
+    .tag { font-size: 0.68rem; font-weight: 600; padding: 3px 9px; border-radius: 20px; background: var(--surface-alt); color: var(--text-secondary); border: 1px solid var(--border); }
+    .tag-gov { background: rgba(0,51,102,0.08); color: var(--navy); border-color: rgba(0,51,102,0.2); }
+    .tag-new { background: rgba(0,122,77,0.08); color: var(--green); border-color: rgba(0,122,77,0.2); }
+    .tag-hot { background: rgba(222,56,49,0.08); color: var(--red); border-color: rgba(222,56,49,0.2); }
+    [data-theme="dark"] .tag-gov { background: rgba(77,142,204,0.12); color: var(--navy-mid); }
+    [data-theme="dark"] .tag-new { color: #00C37A; }
+    .job-meta { display: flex; flex-direction: column; align-items: flex-end; gap: 5px; flex-shrink: 0; }
+    .job-location { font-size: 0.72rem; color: var(--text-muted); display: flex; align-items: center; gap: 3px; }
+    .job-posted   { font-size: 0.7rem; font-family: var(--font-mono); color: var(--text-muted); }
+    .job-action   { display: inline-flex; align-items: center; gap: 3px; background: var(--green); color: #fff; font-size: 0.72rem; font-weight: 700; padding: 5px 12px; border-radius: 6px; transition: background 0.2s; }
+    .job-card:hover .job-action { background: var(--green-dark); }
+
+    .jobs-error { background: var(--surface); border: 1.5px dashed var(--border); border-radius: 12px; padding: 40px 24px; text-align: center; display: none; }
+    .jobs-error.visible { display: block; }
+    .jobs-error p { color: var(--text-muted); font-size: 0.88rem; margin-top: 8px; }
+
+    /* ═══════════════════════════════════════════════════════════
+       LEARNERSHIPS PROMO BANNER
+    ══════════════════════════════════════════════════════════ */
+    .promo-banner {
+      background: linear-gradient(135deg, var(--navy) 0%, var(--navy-mid) 100%);
+      border-radius: 14px; padding: 36px 32px;
+      color: #fff; display: flex; align-items: center;
+      justify-content: space-between; flex-wrap: wrap; gap: 20px;
+      margin-bottom: 0; position: relative; overflow: hidden;
+    }
+    [data-theme="dark"] .promo-banner { background: linear-gradient(135deg, #0A1A35 0%, #0D2850 100%); }
+    .promo-banner::after { content: ''; position: absolute; right: -10px; bottom: -20px; width: 110px; height: 110px; opacity: 0.04; pointer-events: none; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='white'%3E%3Cpath d='M3 22h18M6 18V11M10 18V11M14 18V11M18 18V11M12 2L2 7h20z'/%3E%3C/svg%3E") no-repeat center/contain; }
+    .promo-text h2 { font-family: var(--font-display); font-size: 1.45rem; font-weight: 700; margin-bottom: 6px; }
+    .promo-text p  { font-size: 0.87rem; color: rgba(255,255,255,0.70); max-width: 460px; line-height: 1.65; }
+    .promo-text .gold { color: var(--gold); }
+
+    /* ═══════════════════════════════════════════════════════════
+       FOOTER
+    ══════════════════════════════════════════════════════════ */
+    .site-footer { background: var(--navy); color: rgba(255,255,255,0.72); padding: 52px 0 28px; }
+    [data-theme="dark"] .site-footer { background: #060A0F; }
+    .footer-grid { display: grid; grid-template-columns: 1fr; gap: 36px; margin-bottom: 36px; }
+    @media (min-width: 640px) { .footer-grid { grid-template-columns: 2fr 1fr 1fr; } }
+    .footer-brand strong { font-family: var(--font-display); font-size: 1.2rem; color: #fff; display: block; margin-bottom: 10px; }
+    .footer-brand p { font-size: 0.81rem; line-height: 1.7; max-width: 280px; }
+    .footer-col h4 { font-size: 0.68rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; color: var(--gold); margin-bottom: 14px; }
+    .footer-col a  { display: block; font-size: 0.84rem; color: rgba(255,255,255,0.58); margin-bottom: 9px; transition: color 0.15s; }
+    .footer-col a:hover { color: #fff; }
+    .footer-bottom { border-top: 1px solid rgba(255,255,255,0.1); padding-top: 20px; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+    .footer-bottom p { font-size: 0.72rem; }
+    .footer-bottom a { color: var(--gold); }
+    .flag-dots-footer { display: flex; gap: 4px; }
+    .flag-dots-footer span { width: 12px; height: 12px; border-radius: 50%; }
+
+    /* ═══════════════════════════════════════════════════════════
+       FLOATING iOS-STYLE DOCK
+    ══════════════════════════════════════════════════════════ */
+    .floating-dock {
+      position: fixed; bottom: 14px; left: 50%;
+      transform: translateX(-50%); z-index: 1000;
+      width: min(calc(100vw - 20px), 560px);
+    }
+
+    .dock-container {
+      background: var(--dock-bg);
+      backdrop-filter: blur(24px) saturate(180%);
+      -webkit-backdrop-filter: blur(24px) saturate(180%);
+      border: 1px solid var(--dock-border);
+      border-radius: 22px;
+      padding: 9px 12px;
+      display: flex; align-items: center; gap: 4px;
+      overflow-x: auto; scrollbar-width: none;
+      box-shadow: var(--dock-shadow);
+    }
+    .dock-container::-webkit-scrollbar { display: none; }
+
+    .dock-item {
+      display: flex; flex-direction: column; align-items: center; gap: 4px;
+      padding: 6px 10px; border-radius: 14px;
+      cursor: pointer; text-decoration: none;
+      transition: transform 0.22s var(--ease-spring);
+      flex-shrink: 0; min-width: 56px;
+    }
+    .dock-item:hover { transform: translateY(-6px) scale(1.06); }
+
+    .dock-bubble {
+      width: 44px; height: 44px; border-radius: 13px;
+      background: var(--dock-bubble);
+      border: 1px solid var(--dock-border);
+      display: flex; align-items: center; justify-content: center;
+      color: var(--text-secondary);
+      transition: box-shadow 0.22s var(--ease-spring), background 0.2s, color 0.2s;
+    }
+    .dock-item:hover .dock-bubble { box-shadow: 0 6px 18px rgba(0,0,0,0.18); color: var(--text-primary); }
+
+    .dock-label {
+      font-size: 0.58rem; font-weight: 600;
+      color: var(--dock-label); letter-spacing: 0.02em;
+      white-space: nowrap;
+    }
+
+    /* Active dock item */
+    .dock-item.active .dock-bubble { background: var(--green-light); border-color: rgba(0,122,77,0.25); }
+    [data-theme="dark"] .dock-item.active .dock-bubble { background: rgba(0,195,122,0.15); border-color: rgba(0,195,122,0.3); }
+    .dock-item.active .dock-label { color: var(--dock-active-lbl); font-weight: 700; }
+
+    /* VIP / highlighted dock item */
+    .dock-item.dock-vip .dock-bubble {
+      background: linear-gradient(135deg, var(--gold) 0%, var(--gold-dark) 100%);
+      border: none;
+      box-shadow: 0 0 16px rgba(212,144,10,0.45), 0 4px 12px rgba(212,144,10,0.25);
+    }
+    .dock-item.dock-vip .dock-label { color: var(--gold-dark); font-weight: 700; }
+    [data-theme="dark"] .dock-item.dock-vip .dock-label { color: var(--gold); }
+    .dock-item.dock-vip:hover .dock-bubble { box-shadow: 0 0 30px rgba(212,144,10,0.55), 0 8px 20px rgba(212,144,10,0.3); }
+    .dock-item.dock-vip:hover { transform: translateY(-8px) scale(1.1); }
+
+    /* Dock divider */
+    .dock-sep { width: 1px; height: 34px; background: var(--dock-border); flex-shrink: 0; margin: 0 3px; }
+
+    /* Kebab button */
+    .dock-kebab {
+      width: 44px; height: 44px; border-radius: 13px;
+      background: var(--dock-bubble); border: 1px solid var(--dock-border);
+      display: flex; align-items: center; justify-content: center;
+      cursor: pointer; flex-shrink: 0;
+      transition: all 0.22s var(--ease-spring); position: relative;
+    }
+    .dock-kebab:hover { transform: translateY(-4px); box-shadow: 0 6px 18px rgba(0,0,0,0.15); }
+    .kebab-dots { display: flex; flex-direction: column; gap: 3px; }
+    .kd { width: 3.5px; height: 3.5px; border-radius: 50%; background: var(--dock-label); transition: background 0.15s; }
+    .dock-kebab:hover .kd { background: var(--text-primary); }
+
+    /* Kebab dropdown */
+    .kebab-dropdown {
+      position: absolute; bottom: calc(100% + 10px); right: 0;
+      background: var(--kebab-bg);
+      backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px);
+      border: 1px solid var(--border); border-radius: 14px; padding: 7px;
+      min-width: 190px; z-index: 9999;
+      opacity: 0; pointer-events: none;
+      transform: translateY(8px) scale(0.95);
+      transform-origin: bottom right;
+      transition: all 0.2s var(--ease);
+      box-shadow: var(--shadow-lg);
+    }
+    .kebab-dropdown.open { opacity: 1; pointer-events: all; transform: translateY(0) scale(1); }
+    .kd-item {
+      display: flex; align-items: center; gap: 10px;
+      padding: 10px 12px; border-radius: 9px;
+      font-size: 0.82rem; font-weight: 500;
+      color: var(--kebab-item); cursor: pointer;
+      text-decoration: none; transition: background 0.15s;
+    }
+    .kd-item:hover { background: var(--kebab-hover); color: var(--text-primary); }
+    .kd-item .ki { font-size: 0.95rem; }
+    .kd-sep { height: 1px; background: var(--border); margin: 4px 0; }
+
+    /* ═══════════════════════════════════════════════════════════
+       ANIMATIONS
+    ══════════════════════════════════════════════════════════ */
+    @keyframes fadeInDown { from { opacity: 0; transform: translateY(-16px); } to { opacity: 1; transform: none; } }
+    @keyframes fadeInUp   { from { opacity: 0; transform: translateY(16px);  } to { opacity: 1; transform: none; } }
+    @keyframes pulse      { 0%,100% { opacity: 1; } 50% { opacity: 0.45; } }
+
+    /* ═══════════════════════════════════════════════════════════
+       RESPONSIVE TWEAKS
+    ══════════════════════════════════════════════════════════ */
+    @media (max-width: 767px) {
+      .header-controls .btn-browse { display: none; }
+      .job-meta { display: none; }
+    }
+    @media print { .site-header, .floating-dock, .gov-banner { display: none; } }
+  </style>
+</head>
+<body>
+
+<!-- ── GOV BANNER ── -->
+<div class="gov-banner" role="banner" aria-label="Official South African career portal">
+  <div class="flag-strip" aria-hidden="true">
+    <span class="fs-green"></span><span class="fs-gold"></span><span class="fs-red"></span><span class="fs-black"></span><span class="fs-blue"></span>
+  </div>
+  Official South African Career &amp; Opportunities Portal &nbsp;|&nbsp; Verified Listings Only
+</div>
+
+<!-- ── SITE HEADER ── -->
+<header class="site-header" role="banner">
+  <div class="container header-inner">
+
+    <!-- Logo -->
+    <a href="index.html" class="site-logo" aria-label="NextStep Careers SA — Home">
+      <div class="logo-emblem" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+      </div>
+      <div class="logo-text">
+        <strong>NextStep Careers SA</strong>
+        <span>South Africa's Career Portal</span>
+      </div>
+    </a>
+
+    <!-- Desktop nav — full enhanced navigation -->
+    <nav class="desktop-nav" aria-label="Main navigation">
+      <a href="index.html" class="active">Home</a>
+      <a href="sectors.html">Jobs</a>
+      <a href="learnerships.html">Learnerships</a>
+      <a href="bursaries.html">Bursaries</a>
+      <a href="aiedge.html">AI Edge</a>
+      <a href="digitalhustles.html">Hustles</a>
+      <a href="creatoreconomy.html">Creators</a>
+      <a href="academy.html">Academy</a>
+      <a href="sector-guides.html">Guides</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+
+    <!-- Header controls: theme toggle + CTA buttons -->
+    <div class="header-controls">
+      <!-- Light/Dark toggle -->
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle light/dark mode">
+        <span class="icon-moon" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </span>
+        <span class="icon-sun" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+        </span>
+      </button>
+
+      <a href="sectors.html" class="btn-browse" aria-label="Browse all jobs">Browse Jobs</a>
+
+      <!-- REQUEST CV DRAFT — replaces Upload CV -->
+      <a href="myservices.html" class="btn-cv-draft" aria-label="Request a professional CV draft from our team">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+        Request CV Draft
+      </a>
+    </div>
+
+  </div>
+</header>
+
+<!-- ── HERO SECTION ── -->
+<section class="hero" aria-label="Hero — find your next career step">
+  <div class="hero-flag-bar" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
+  <div class="container">
+    <div class="hero-content">
+      <div class="hero-badge" role="status">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+        Trusted by 1M+ South Africans
+      </div>
+      <h1>
+        Your <span class="accent">Next Career Step</span><br/>Starts Right Here
+      </h1>
+      <p class="hero-sub">
+        Government jobs, learnerships, bursaries, AI tools and digital hustles — across all nine provinces. Built for South African matriculants and young professionals who are ready to move.
+      </p>
+
+      <!-- Search bar -->
+      <form class="hero-search" role="search" aria-label="Job search" onsubmit="handleSearch(event)">
+        <div class="search-field">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+          <input type="search" id="search-input" name="q" placeholder="Job title, keyword or company…" autocomplete="off" aria-label="Search jobs"/>
+        </div>
+        <div class="search-location" aria-label="Filter by province">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          <select id="province-select" aria-label="Select province">
+            <option value="">All Provinces</option>
+            <option>Gauteng</option><option>Western Cape</option><option>KwaZulu-Natal</option>
+            <option>Eastern Cape</option><option>Limpopo</option><option>Mpumalanga</option>
+            <option>North West</option><option>Northern Cape</option><option>Free State</option>
+          </select>
+        </div>
+        <button type="submit" class="search-submit" aria-label="Search jobs">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+          Search
+        </button>
+      </form>
+
+      <!-- Hero stats -->
+      <div class="hero-stats" role="list" aria-label="Portal statistics">
+        <div class="hero-stat" role="listitem"><strong id="stat-jobs">12,400+</strong><span>Active Jobs</span></div>
+        <div class="hero-stat" role="listitem"><strong>850+</strong><span>Learnerships</span></div>
+        <div class="hero-stat" role="listitem"><strong>320+</strong><span>Bursaries</span></div>
+        <div class="hero-stat" role="listitem"><strong>9</strong><span>Provinces</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════════════
+     [AdSense Slot 1] — Between Hero & AI Edge
+     Leaderboard / Responsive — high-visibility placement
+══════════════════════════════════════════════════ -->
+<!-- [AdSense Slot 1] -->
+<div class="ad-slot-wrap container">
+  <div class="ad-slot">
+    <span class="ad-label">Advertisement</span>
+    <ins class="adsbygoogle" style="display:block"
+         data-ad-client="ca-pub-XXXXXXXXXXXXXXXXX"
+         data-ad-slot="XXXXXXXXXX"
+         data-ad-format="auto"
+         data-full-width-responsive="true"></ins>
+    <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+  </div>
+</div>
+
+
+<!-- ── CATEGORY GRID ── -->
+<section class="section-wrap" id="sectors" aria-labelledby="cat-heading">
+  <div class="container">
+    <div class="section-header">
+      <div>
+        <p class="section-eyebrow">Browse by Sector</p>
+        <h2 class="section-title" id="cat-heading">Find Jobs in Your Field</h2>
+      </div>
+      <a href="sectors.html" class="section-link" aria-label="View all sectors">All Sectors →</a>
+    </div>
+    <div class="category-grid" role="list">
+      <a href="government-jobs.html"  class="category-card" style="--card-color:#003366;--card-bg:rgba(0,51,102,0.06)"    role="listitem" aria-label="Browse Government jobs"><div class="cat-icon" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="22" x2="21" y2="22"/><line x1="6" y1="18" x2="6" y2="11"/><line x1="10" y1="18" x2="10" y2="11"/><line x1="14" y1="18" x2="14" y2="11"/><line x1="18" y1="18" x2="18" y2="11"/><polygon points="12 2 20 7 4 7"/></svg></div><h3>Government</h3><p>2,340 posts</p></a>
+      <a href="retail-jobs.html"      class="category-card" style="--card-color:#007A4D;--card-bg:rgba(0,122,77,0.06)"    role="listitem" aria-label="Browse Retail and FMCG jobs"><div class="cat-icon" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg></div><h3>Retail &amp; FMCG</h3><p>1,820 posts</p></a>
+      <a href="tech-jobs.html"        class="category-card" style="--card-color:#6D28D9;--card-bg:rgba(109,40,217,0.06)"  role="listitem" aria-label="Browse Technology and ICT jobs"><div class="cat-icon" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg></div><h3>Technology &amp; ICT</h3><p>1,140 posts</p></a>
+      <a href="logistics-jobs.html"   class="category-card" style="--card-color:#D97706;--card-bg:rgba(217,119,6,0.06)"   role="listitem" aria-label="Browse Logistics and Supply Chain jobs"><div class="cat-icon" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg></div><h3>Logistics &amp; Supply</h3><p>890 posts</p></a>
+      <a href="healthcare-jobs.html"  class="category-card" style="--card-color:#DE3831;--card-bg:rgba(222,56,49,0.06)"   role="listitem" aria-label="Browse Healthcare jobs"><div class="cat-icon" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg></div><h3>Healthcare</h3><p>750 posts</p></a>
+      <a href="finance-jobs.html"     class="category-card" style="--card-color:#0E7490;--card-bg:rgba(14,116,144,0.06)"  role="listitem" aria-label="Browse Finance and Banking jobs"><div class="cat-icon" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></div><h3>Finance &amp; Banking</h3><p>670 posts</p></a>
+      <a href="education-jobs.html"   class="category-card" style="--card-color:#065F46;--card-bg:rgba(6,95,70,0.06)"     role="listitem" aria-label="Browse Education jobs"><div class="cat-icon" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg></div><h3>Education</h3><p>540 posts</p></a>
+      <a href="construction-jobs.html" class="category-card" style="--card-color:#92400E;--card-bg:rgba(146,64,14,0.06)" role="listitem" aria-label="Browse Construction and Engineering jobs"><div class="cat-icon" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 20h20M4 20V10l8-6 8 6v10"/><path d="M10 20v-6h4v6"/></svg></div><h3>Construction</h3><p>480 posts</p></a>
+      <a href="agriculture-jobs.html" class="category-card" style="--card-color:#3F6212;--card-bg:rgba(63,98,18,0.06)"    role="listitem" aria-label="Browse Agriculture jobs"><div class="cat-icon" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22V12M12 12C12 7 17 3 21 3c0 4-3 9-9 9zM12 12C12 7 7 3 3 3c0 4 3 9 9 9z"/><path d="M3 21c3-4 6-7 9-9"/></svg></div><h3>Agriculture</h3><p>320 posts</p></a>
+      <a href="hospitality-jobs.html" class="category-card" style="--card-color:#9D174D;--card-bg:rgba(157,23,77,0.06)"   role="listitem" aria-label="Browse Hospitality and Tourism jobs"><div class="cat-icon" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8h1a4 4 0 0 1 0 8h-1"/><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/><line x1="6" y1="1" x2="6" y2="4"/><line x1="10" y1="1" x2="10" y2="4"/><line x1="14" y1="1" x2="14" y2="4"/></svg></div><h3>Hospitality</h3><p>410 posts</p></a>
+    </div>
+  </div>
+</section>
+
+
+<!-- ════════════════════════════════════════════════════
+     ① AI EDGE SECTION — FOMO + FREE PROMPTS
+════════════════════════════════════════════════════ -->
+<section class="ai-edge-section" id="ai-edge" aria-labelledby="ai-heading">
+  <div class="container">
+    <div class="ai-layout">
+
+      <!-- Left: Copy + Prompts -->
+      <div>
+        <p class="section-eyebrow">AI Edge</p>
+        <h2 class="section-title" id="ai-heading">
+          While You Type One CV,<br/>Others Apply to 50 Jobs.
+        </h2>
+        <p class="section-sub" style="margin-bottom:24px;">
+          AI tools can write tailored cover letters, research companies and optimise your CV keywords in minutes — completely free. Copy these prompts into ChatGPT, Claude or Gemini now.
+        </p>
+        <!-- AI Edge page link -->
+        <p style="margin-top:-4px;margin-bottom:18px;">
+          <a href="aiedge.html" aria-label="View full AI Edge guide" style="font-size:0.84rem;font-weight:600;color:var(--green);display:inline-flex;align-items:center;gap:6px;">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+            Read the Full AI Edge Guide →
+          </a>
+        </p>
+
+        <!-- FOMO bar -->
+        <div class="fomo-alert" role="note">
+          <span class="fi"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></span>
+          <span><strong>Market Reality:</strong> The average SA job advert receives 400–1,200 applications within 48 hours. ATS software auto-rejects up to 75% before a human sees them. Candidates getting hired are not more qualified — they are better positioned.</span>
+        </div>
+
+        <!-- 3 free prompts -->
+        <div class="prompt-list">
+
+          <div class="prompt-card">
+            <div class="pc-head"><div class="pc-num">01</div><strong>ATS-Proof CV Keyword Optimiser</strong></div>
+            <div class="pc-prompt" style="position:relative;">
+              Act as an expert South African CV writer. Rewrite my CV summary and skills section using these exact keywords from the job advert: [paste advert here]. My current CV: [paste CV]. Make it ATS-friendly, concise, and targeted for a SA recruiter.
+              <button class="copy-btn" onclick="copyPrompt(this)" aria-label="Copy ATS prompt">Copy</button>
+            </div>
+          </div>
+
+          <div class="prompt-card">
+            <div class="pc-head"><div class="pc-num">02</div><strong>Cover Letter in 60 Seconds</strong></div>
+            <div class="pc-prompt" style="position:relative;">
+              Write a professional, confident cover letter for a South African applicant applying for [Job Title] at [Company Name]. My background: [2-3 bullet points]. Tone: professional but not robotic. Max 250 words. End with a strong call to action.
+              <button class="copy-btn" onclick="copyPrompt(this)" aria-label="Copy cover letter prompt">Copy</button>
+            </div>
+          </div>
+
+          <div class="prompt-card">
+            <div class="pc-head"><div class="pc-num">03</div><strong>Interview Prep Simulator</strong></div>
+            <div class="pc-prompt" style="position:relative;">
+              You are a tough South African hiring manager for [Company]. Ask me 8 likely interview questions for [Job Title]. After each of my answers, critique using the STAR method and suggest improvements specific to SA corporate culture.
+              <button class="copy-btn" onclick="copyPrompt(this)" aria-label="Copy interview prep prompt">Copy</button>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Right: Before/After comparison + service CTA -->
+      <div>
+        <div class="compare-visual">
+          <div class="compare-card cc-bad" aria-label="Without AI — old way">
+            <div class="cc-label"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="display:inline;vertical-align:middle;margin-right:4px"><circle cx="12" cy="12" r="10"/><line x1="15" y1="9" x2="9" y2="15"/><line x1="9" y1="9" x2="15" y2="15"/></svg>Without AI — The Old Way</div>
+            <div class="cc-number">3</div>
+            <p class="cc-desc">Applications per day. Manual typing, generic cover letters, no keyword research. Submission-to-ghosting ratio: very high.</p>
+          </div>
+          <div class="compare-card cc-good" aria-label="With AI tools — new approach">
+            <div class="cc-label"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="display:inline;vertical-align:middle;margin-right:4px"><circle cx="12" cy="12" r="10"/><polyline points="9 12 11 14 15 10"/></svg>With AI Tools — Your New Reality</div>
+            <div class="cc-number">50+</div>
+            <p class="cc-desc">Tailored, ATS-optimised applications per day. Each cover letter personalised in 90 seconds. Each CV keyword-matched to the advert.</p>
+          </div>
+          <!-- CTA to services page -->
+          <a href="myservices.html" class="btn-service" aria-label="Get a professional CV draft from our team">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="12" y1="18" x2="12" y2="12"/><line x1="9" y1="15" x2="15" y2="15"/></svg>
+            Request Your CV Draft — We'll Do It For You
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════════════
+     [AdSense Slot 2] — Between AI Edge & Digital Hustles
+     Mid-content responsive — strong scroll position
+══════════════════════════════════════════════════ -->
+<!-- [AdSense Slot 2] -->
+<div class="ad-slot-wrap container">
+  <div class="ad-slot">
+    <span class="ad-label">Advertisement</span>
+    <ins class="adsbygoogle" style="display:block"
+         data-ad-client="ca-pub-XXXXXXXXXXXXXXXXX"
+         data-ad-slot="XXXXXXXXXX"
+         data-ad-format="auto"
+         data-full-width-responsive="true"></ins>
+    <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+  </div>
+</div>
+
+
+<!-- ════════════════════════════════════════════════════
+     ② DIGITAL HUSTLES — Income While You Job Hunt
+════════════════════════════════════════════════════ -->
+<section class="hustles-section" id="hustles" aria-labelledby="hustles-heading">
+  <div class="container">
+    <div class="section-header">
+      <div>
+        <p class="section-eyebrow">Digital Hustles</p>
+        <h2 class="section-title" id="hustles-heading">HR Hasn't Replied Yet? Make R500 Today From Your Phone.</h2>
+        <p class="section-sub">Legitimate, verifiable income streams South Africans are generating right now — with just a smartphone and internet connection.</p>
+      </div>
+      <a href="digitalhustles.html" class="section-link" aria-label="View all digital hustle guides">All Hustles →</a>
+    </div>
+
+    <div class="hustle-grid" role="list">
+
+      <div class="hustle-card" style="--hc-accent:#007A4D;--hc-bg:rgba(0,122,77,0.07);--hc-border:rgba(0,122,77,0.15)" role="listitem">
+        <div class="hc-icon" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg></div>
+        <div class="hc-earn">R150 – R800 per test</div>
+        <h3>App &amp; Website Testing</h3>
+        <p>Get paid to use apps and report bugs or usability issues. No technical skills needed — just an honest opinion and the ability to record your screen. Platforms: UserTesting, Testbirds, Userfeel.</p>
+        <a href="digitalhustles.html#app-testing" class="hc-cta" aria-label="Learn about app testing hustle">Start earning →</a>
+      </div>
+
+      <div class="hustle-card" style="--hc-accent:#D97706;--hc-bg:rgba(217,119,6,0.07);--hc-border:rgba(217,119,6,0.18)" role="listitem">
+        <div class="hc-icon" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg></div>
+        <div class="hc-earn">R50 – R250 per hour</div>
+        <h3>Virtual Assistant</h3>
+        <p>Help international or local businesses with email management, calendar scheduling, data entry and social media — from your phone or laptop, anywhere in SA. Start on Fiverr and Upwork.</p>
+        <a href="digitalhustles.html#virtual-assistant" class="hc-cta" aria-label="Learn about virtual assistant hustle">Start earning →</a>
+      </div>
+
+      <div class="hustle-card" style="--hc-accent:#6D28D9;--hc-bg:rgba(109,40,217,0.07);--hc-border:rgba(109,40,217,0.18)" role="listitem">
+        <div class="hc-icon" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg></div>
+        <div class="hc-earn">R0.60 – R1.50 per minute</div>
+        <h3>Audio Transcription</h3>
+        <p>Convert recorded audio into typed text. Strong English and fast typing are your only requirements. 100% remote, flexible hours. Try Rev.com, GoTranscript or TranscribeMe.</p>
+        <a href="digitalhustles.html#transcription" class="hc-cta" aria-label="Learn about transcription hustle">Start earning →</a>
+      </div>
+
+      <div class="hustle-card" style="--hc-accent:#DE3831;--hc-bg:rgba(222,56,49,0.07);--hc-border:rgba(222,56,49,0.18)" role="listitem">
+        <div class="hc-icon" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46A2.78 2.78 0 0 0 1.46 6.42 29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58 2.78 2.78 0 0 0 1.95 1.96C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.96A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02"/></svg></div>
+        <div class="hc-earn">R500 – R3,000 per client/month</div>
+        <h3>Social Media Management</h3>
+        <p>Small SA businesses urgently need someone to run their Facebook and Instagram. Package your service at R1,000–R2,500 per client per month. Three clients = R4,500+ extra monthly income.</p>
+        <a href="digitalhustles.html#social-media" class="hc-cta" aria-label="Learn about social media management hustle">Start earning →</a>
+      </div>
+
+      <div class="hustle-card" style="--hc-accent:#0E7490;--hc-bg:rgba(14,116,144,0.07);--hc-border:rgba(14,116,144,0.18)" role="listitem">
+        <div class="hc-icon" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="10" rx="2"/><circle cx="12" cy="5" r="2"/><path d="M12 7v4"/><line x1="8" y1="16" x2="8" y2="16"/><line x1="16" y1="16" x2="16" y2="16"/></svg></div>
+        <div class="hc-earn">R30 – R120 per hour</div>
+        <h3>AI Data Labelling</h3>
+        <p>Help train AI models by labelling images, text and audio. Scale AI, Appen and Remotasks hire globally. SA-based workers receive USD payments via Payoneer or PayPal.</p>
+        <a href="digitalhustles.html#ai-labelling" class="hc-cta" aria-label="Learn about AI data labelling hustle">Start earning →</a>
+      </div>
+
+      <div class="hustle-card" style="--hc-accent:#FFB612;--hc-bg:rgba(255,182,18,0.08);--hc-border:rgba(255,182,18,0.25)" role="listitem">
+        <div class="hc-icon" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/><path d="M12 2l2 4h4l-3 3 1 4-4-2-4 2 1-4-3-3h4z"/></svg></div>
+        <div class="hc-earn">$5 – $150 per gig (USD)</div>
+        <h3>Fiverr Micro-Services</h3>
+        <p>Sell any skill — CV writing, logo design, voice-over, data entry, proofreading. SA-based sellers earn USD, withdrawable via Payoneer or direct bank transfer. Start with 3 listings today.</p>
+        <a href="digitalhustles.html#fiverr" class="hc-cta" aria-label="Learn about Fiverr hustle">Start earning →</a>
+      </div>
+
+    </div>
+    <div style="text-align:center;margin-top:28px;">
+      <a href="digitalhustles.html" style="display:inline-flex;align-items:center;gap:7px;background:var(--green);color:#fff;font-size:0.88rem;font-weight:600;padding:12px 26px;border-radius:9px;transition:background 0.2s;" aria-label="View all digital hustles">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+        View All Digital Hustles →
+      </a>
+    </div>
+  </div>
+</section>
+
+
+<!-- ════════════════════════════════════════════════════
+     ③ CREATOR ECONOMY — Personal Branding
+════════════════════════════════════════════════════ -->
+<section class="creator-section" id="creator-economy" aria-labelledby="creator-heading">
+  <div class="container">
+    <div class="section-header">
+      <div>
+        <p class="section-eyebrow">Creator Economy</p>
+        <h2 class="section-title" id="creator-heading">Your Personality Is Your Best CV</h2>
+        <p class="section-sub">The recruiter who can't find your CV <em>will</em> find your content. South Africans are landing jobs and remote contracts simply by documenting their learning journey on TikTok and YouTube.</p>
+      </div>
+      <a href="creatoreconomy.html" class="section-link" aria-label="Read the full Creator Economy guide">Full Creator Guide →</a>
+    </div>
+
+    <div class="creator-layout">
+
+      <!-- Phone mockup -->
+      <div class="phone-wrap" aria-hidden="true">
+        <div class="phone-frame">
+          <div class="phone-notch"></div>
+          <div class="phone-screen">
+            <div class="ps-hdr">
+              <div class="ps-av"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></div>
+              <div><div class="ps-name">@thabo_upskills</div><div class="ps-handle">Day 47/100 · IBM SkillsBuild · ZA</div></div>
+            </div>
+            <div class="ps-thumb">
+              <span class="ps-play"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="5 3 19 12 5 21 5 3"/></svg></span>
+              <div class="ps-thumb-lbl">"Day 47: I Got My First Cloud Badge"</div>
+            </div>
+            <div class="ps-stats">
+              <div class="ps-stat"><strong>12.4K</strong><small>Views</small></div>
+              <div class="ps-stat"><strong>847</strong><small>Likes</small></div>
+              <div class="ps-stat"><strong>3</strong><small>DMs</small></div>
+            </div>
+            <div class="ps-quote"><strong>"A Vodacom recruiter DM'd me after Day 22."</strong> No CV required. Just consistent content.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Steps -->
+      <div class="creator-steps">
+
+        <div class="cs-row">
+          <div class="cs-num">01</div>
+          <div class="cs-body">
+            <strong>Start a 30-Day Learning Challenge</strong>
+            <p>Pick one free course — IBM SkillsBuild, Google IT Support, or a SETA learnership. Document your daily progress in 60-second videos. Your phone camera is enough.</p>
+            <div class="platform-pills"><span class="pill pill-tt"><svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor" style="vertical-align:middle;margin-right:3px"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 00-.79-.05 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.33-6.34V8.87a8.18 8.18 0 004.78 1.52V7.03a4.85 4.85 0 01-1.01-.34z"/></svg>TikTok</span><span class="pill pill-yt"><svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor" style="vertical-align:middle;margin-right:3px"><path d="M22.54 6.42a2.78 2.78 0 00-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46A2.78 2.78 0 001.46 6.42 29 29 0 001 12a29 29 0 00.46 5.58 2.78 2.78 0 001.95 1.96C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 001.95-1.96A29 29 0 0023 12a29 29 0 00-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" fill="white"/></svg>YouTube Shorts</span></div>
+          </div>
+        </div>
+
+        <div class="cs-row">
+          <div class="cs-num">02</div>
+          <div class="cs-body">
+            <strong>Use TikTok / YouTube 'Photo Mode'</strong>
+            <p>No video confidence yet? Use photo slideshow mode. Post your certificate screenshot, your notes, your week's progress. Add trending SA audio. Caption what you learned and hashtag <em>#SALearnership</em> and <em>#JobSeekerSA</em>.</p>
+            <div class="platform-pills"><span class="pill pill-tt"><svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor" style="vertical-align:middle;margin-right:3px"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 00-.79-.05 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.33-6.34V8.87a8.18 8.18 0 004.78 1.52V7.03a4.85 4.85 0 01-1.01-.34z"/></svg>Photo Mode</span></div>
+          </div>
+        </div>
+
+        <div class="cs-row">
+          <div class="cs-num">03</div>
+          <div class="cs-body">
+            <strong>Make LinkedIn a Living Portfolio</strong>
+            <p>Every certification you earn — post it to LinkedIn with a paragraph about what you learned and how it applies to work. SA recruiters search LinkedIn daily. Your activity feeds their algorithm.</p>
+            <div class="platform-pills"><span class="pill pill-li"><svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor" style="vertical-align:middle;margin-right:3px"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>LinkedIn</span></div>
+          </div>
+        </div>
+
+        <div class="cs-row">
+          <div class="cs-num">04</div>
+          <div class="cs-body">
+            <strong>Tag Companies You Want to Work For</strong>
+            <p>Finished an IBM course? Post and tag @Vodacom, @MTN, @StandardBank or any target company. This is strategic visibility — companies monitor their mentions. One post can become a DM that becomes an interview.</p>
+            <div class="platform-pills"><span class="pill pill-tt"><svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor" style="vertical-align:middle;margin-right:3px"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 00-.79-.05 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.33-6.34V8.87a8.18 8.18 0 004.78 1.52V7.03a4.85 4.85 0 01-1.01-.34z"/></svg>TikTok</span><span class="pill pill-li"><svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor" style="vertical-align:middle;margin-right:3px"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>LinkedIn</span></div>
+          </div>
+        </div>
+
+        <div class="cs-row">
+          <div class="cs-num">05</div>
+          <div class="cs-body">
+            <strong>Your Content IS Your Interview</strong>
+            <p>When a recruiter sees 30 days of consistent, documented learning — they don't need to ask if you're self-motivated. You've already proved it. <strong style="color:var(--green)">Content beats credentials at entry level.</strong></p>
+            <div class="platform-pills"><span class="pill pill-yt"><svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor" style="vertical-align:middle;margin-right:3px"><path d="M22.54 6.42a2.78 2.78 0 00-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46A2.78 2.78 0 001.46 6.42 29 29 0 001 12a29 29 0 00.46 5.58 2.78 2.78 0 001.95 1.96C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 001.95-1.96A29 29 0 0023 12a29 29 0 00-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" fill="white"/></svg>YouTube</span><span class="pill pill-li"><svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor" style="vertical-align:middle;margin-right:3px"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>LinkedIn</span></div>
+          </div>
+        </div>
+
+        <div style="margin-top:8px;">
+          <a href="creatoreconomy.html" style="display:inline-flex;align-items:center;gap:7px;background:linear-gradient(135deg,#7C3AED,#A855F7);color:#fff;font-size:0.88rem;font-weight:600;padding:12px 24px;border-radius:9px;text-decoration:none;transition:opacity 0.2s;" aria-label="Read the full Creator Economy guide">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 7l-7 5 7 5V7z"/><rect x="1" y="5" width="15" height="14" rx="2" ry="2"/></svg>
+            Full Creator Economy Guide →
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ── LATEST JOB POSTS ── -->
+<section class="section-wrap" id="latest-jobs" aria-labelledby="jobs-heading">
+  <div class="container">
+    <div class="section-header">
+      <div>
+        <p class="section-eyebrow">Latest Listings</p>
+        <h2 class="section-title" id="jobs-heading">Fresh Job Posts</h2>
+      </div>
+      <a href="sectors.html" class="section-link">View All →</a>
+    </div>
+
+    <!-- Loading skeletons -->
+    <div class="jobs-loading" id="jobs-loading" aria-live="polite" aria-label="Loading jobs">
+      <div class="job-skeleton"><div class="sk-logo"></div><div class="sk-lines"><div class="sk-line w80"></div><div class="sk-line w60"></div><div class="sk-line w40"></div></div></div>
+      <div class="job-skeleton"><div class="sk-logo"></div><div class="sk-lines"><div class="sk-line w80"></div><div class="sk-line w60"></div><div class="sk-line w40"></div></div></div>
+      <div class="job-skeleton"><div class="sk-logo"></div><div class="sk-lines"><div class="sk-line w60"></div><div class="sk-line w80"></div><div class="sk-line w40"></div></div></div>
+    </div>
+
+    <div id="jobs-container" role="list" aria-label="Latest job listings"></div>
+
+    <div class="jobs-error" id="jobs-error" role="alert">
+      <p style="color:var(--text-muted);display:flex;justify-content:center"><svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg></p>
+      <p>Could not load latest jobs right now. Please try again shortly.</p>
+      <button onclick="fetchLatestJobs()" class="btn-service" style="margin-top:16px;width:auto;padding:12px 24px">Retry</button>
+    </div>
+  </div>
+</section>
+
+
+<!-- ── LEARNERSHIPS PROMO BANNER ── -->
+<section class="section-wrap-alt" aria-labelledby="promo-heading">
+  <div class="container">
+    <div class="promo-banner" role="complementary" aria-label="Learnerships and Bursaries 2026 promotion">
+      <div class="promo-text">
+        <h2 id="promo-heading">2026 SETA Learnerships Are <span class="gold">Now Open</span></h2>
+        <p>Earn a stipend while gaining a nationally recognised qualification. Find SETA-accredited learnerships across retail, logistics, ICT and more.</p>
+      </div>
+      <div style="display:flex;gap:12px;flex-wrap:wrap;flex-shrink:0;">
+        <a href="learnerships.html" class="btn-service" style="width:auto;white-space:nowrap" aria-label="Explore learnerships">Explore Learnerships →</a>
+        <a href="bursaries.html" style="display:inline-flex;align-items:center;gap:6px;background:rgba(255,255,255,0.15);border:1.5px solid rgba(255,255,255,0.35);color:#fff;font-size:0.86rem;font-weight:600;padding:12px 20px;border-radius:8px;white-space:nowrap;text-decoration:none;transition:background 0.2s;" aria-label="Find all bursaries"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg> All Bursaries</a>
+        <a href="bursaries-nsfas.html" style="display:inline-flex;align-items:center;gap:6px;background:rgba(255,255,255,0.10);border:1.5px solid rgba(255,255,255,0.22);color:rgba(255,255,255,0.85);font-size:0.86rem;font-weight:600;padding:12px 20px;border-radius:8px;white-space:nowrap;text-decoration:none;transition:background 0.2s;" aria-label="NSFAS bursaries"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg> NSFAS</a>
+        <a href="bursaries-corporate.html" style="display:inline-flex;align-items:center;gap:6px;background:rgba(255,255,255,0.10);border:1.5px solid rgba(255,255,255,0.22);color:rgba(255,255,255,0.85);font-size:0.86rem;font-weight:600;padding:12px 20px;border-radius:8px;white-space:nowrap;text-decoration:none;transition:background 0.2s;" aria-label="Corporate bursaries"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg> Corporate</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ── BURSARIES QUICK-LINKS SECTION ── -->
+<section style="background:var(--surface-alt);padding:48px 0;" aria-labelledby="bursaries-ql-heading">
+  <div class="container">
+    <div class="section-header" style="margin-bottom:24px;">
+      <div>
+        <p class="section-eyebrow">Bursaries &amp; Funding</p>
+        <h2 class="section-title" id="bursaries-ql-heading">Find the Right <span class="accent">Bursary for You</span></h2>
+        <p style="font-size:0.9rem;color:var(--text-secondary);margin-top:6px;max-width:500px;">Browse bursaries by category — each page lists verified, active funding opportunities for South African students and graduates.</p>
+      </div>
+      <a href="bursaries.html" class="section-link">All Bursaries →</a>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:12px;">
+      <a href="bursaries.html" style="display:flex;align-items:center;gap:13px;background:var(--surface);border:1.5px solid var(--border);border-radius:12px;padding:18px;text-decoration:none;transition:all 0.2s;" onmouseover="this.style.borderColor='var(--green)';this.style.transform='translateY(-2px)'" onmouseout="this.style.borderColor='var(--border)';this.style.transform='none'">
+        <span style="width:40px;height:40px;border-radius:10px;background:rgba(0,122,77,0.09);color:var(--green);display:flex;align-items:center;justify-content:center;flex-shrink:0;"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg></span>
+        <div><strong style="display:block;font-size:0.9rem;color:var(--text-primary);margin-bottom:2px;">All Bursaries</strong><span style="font-size:0.76rem;color:var(--text-muted);">Full bursary directory — all categories</span></div>
+      </a>
+      <a href="bursaries-nsfas.html" style="display:flex;align-items:center;gap:13px;background:var(--surface);border:1.5px solid var(--border);border-radius:12px;padding:18px;text-decoration:none;transition:all 0.2s;" onmouseover="this.style.borderColor='var(--green)';this.style.transform='translateY(-2px)'" onmouseout="this.style.borderColor='var(--border)';this.style.transform='none'">
+        <span style="width:40px;height:40px;border-radius:10px;background:rgba(0,122,77,0.09);color:var(--green);display:flex;align-items:center;justify-content:center;flex-shrink:0;"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg></span>
+        <div><strong style="display:block;font-size:0.9rem;color:var(--text-primary);margin-bottom:2px;">NSFAS Bursaries</strong><span style="font-size:0.76rem;color:var(--text-muted);">National Student Financial Aid Scheme</span></div>
+      </a>
+      <a href="bursaries-corporate.html" style="display:flex;align-items:center;gap:13px;background:var(--surface);border:1.5px solid var(--border);border-radius:12px;padding:18px;text-decoration:none;transition:all 0.2s;" onmouseover="this.style.borderColor='var(--gold-dark)';this.style.transform='translateY(-2px)'" onmouseout="this.style.borderColor='var(--border)';this.style.transform='none'">
+        <span style="width:40px;height:40px;border-radius:10px;background:rgba(212,144,10,0.1);color:var(--gold-dark);display:flex;align-items:center;justify-content:center;flex-shrink:0;"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg></span>
+        <div><strong style="display:block;font-size:0.9rem;color:var(--text-primary);margin-bottom:2px;">Corporate Bursaries</strong><span style="font-size:0.76rem;color:var(--text-muted);">Shoprite, MTN, Vodacom, Standard Bank &amp; more</span></div>
+      </a>
+      <a href="bursaries-government.html" style="display:flex;align-items:center;gap:13px;background:var(--surface);border:1.5px solid var(--border);border-radius:12px;padding:18px;text-decoration:none;transition:all 0.2s;" onmouseover="this.style.borderColor='#003366';this.style.transform='translateY(-2px)'" onmouseout="this.style.borderColor='var(--border)';this.style.transform='none'">
+        <span style="width:40px;height:40px;border-radius:10px;background:rgba(0,51,102,0.09);color:#003366;display:flex;align-items:center;justify-content:center;flex-shrink:0;"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="22" x2="21" y2="22"/><line x1="6" y1="18" x2="6" y2="11"/><line x1="10" y1="18" x2="10" y2="11"/><line x1="14" y1="18" x2="14" y2="11"/><line x1="18" y1="18" x2="18" y2="11"/><polygon points="12 2 20 7 4 7"/></svg></span>
+        <div><strong style="display:block;font-size:0.9rem;color:var(--text-primary);margin-bottom:2px;">Government Bursaries</strong><span style="font-size:0.76rem;color:var(--text-muted);">DPSA, DSI, DoH, DHET funded bursaries</span></div>
+      </a>
+      <a href="bursaries-seta.html" style="display:flex;align-items:center;gap:13px;background:var(--surface);border:1.5px solid var(--border);border-radius:12px;padding:18px;text-decoration:none;transition:all 0.2s;" onmouseover="this.style.borderColor='var(--green)';this.style.transform='translateY(-2px)'" onmouseout="this.style.borderColor='var(--border)';this.style.transform='none'">
+        <span style="width:40px;height:40px;border-radius:10px;background:rgba(0,122,77,0.09);color:var(--green);display:flex;align-items:center;justify-content:center;flex-shrink:0;"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89L17 22l-5-3-5 3 1.523-9.11"/></svg></span>
+        <div><strong style="display:block;font-size:0.9rem;color:var(--text-primary);margin-bottom:2px;">SETA Bursaries</strong><span style="font-size:0.76rem;color:var(--text-muted);">MICT, W&amp;R, TETA, FASSET &amp; all 21 SETAs</span></div>
+      </a>
+      <a href="bursaries-engineering.html" style="display:flex;align-items:center;gap:13px;background:var(--surface);border:1.5px solid var(--border);border-radius:12px;padding:18px;text-decoration:none;transition:all 0.2s;" onmouseover="this.style.borderColor='#92400E';this.style.transform='translateY(-2px)'" onmouseout="this.style.borderColor='var(--border)';this.style.transform='none'">
+        <span style="width:40px;height:40px;border-radius:10px;background:rgba(146,64,14,0.09);color:#92400E;display:flex;align-items:center;justify-content:center;flex-shrink:0;"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.07 4.93l-1.41 1.41M4.93 4.93l1.41 1.41M19.07 19.07l-1.41-1.41M4.93 19.07l1.41-1.41M12 2v2M12 20v2M2 12h2M20 12h2"/></svg></span>
+        <div><strong style="display:block;font-size:0.9rem;color:var(--text-primary);margin-bottom:2px;">Engineering Bursaries</strong><span style="font-size:0.76rem;color:var(--text-muted);">Civil, mechanical, electrical engineering funding</span></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+
+<!-- ── SITE FOOTER ── -->
+<footer class="site-footer" role="contentinfo">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <strong>NextStep Careers SA</strong>
+        <p>South Africa's trusted career portal connecting matriculants, graduates and professionals with verified jobs, learnerships, bursaries and digital skills resources.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <a href="sectors.html">All Job Sectors</a>
+        <a href="government-jobs.html">Government Jobs</a>
+        <a href="retail-jobs.html">Retail &amp; FMCG Jobs</a>
+        <a href="tech-jobs.html">Technology &amp; ICT Jobs</a>
+        <a href="logistics-jobs.html">Logistics Jobs</a>
+        <a href="healthcare-jobs.html">Healthcare Jobs</a>
+        <a href="finance-jobs.html">Finance &amp; Banking Jobs</a>
+        <a href="education-jobs.html">Education Jobs</a>
+        <a href="construction-jobs.html">Construction Jobs</a>
+        <a href="agriculture-jobs.html">Agriculture Jobs</a>
+        <a href="hospitality-jobs.html">Hospitality Jobs</a>
+        <a href="learnerships.html">Learnerships 2026</a>
+        <a href="bursaries.html">All Bursaries</a>
+        <a href="bursaries-nsfas.html">NSFAS Bursaries</a>
+        <a href="bursaries-corporate.html">Corporate Bursaries</a>
+        <a href="bursaries-government.html">Government Bursaries</a>
+        <a href="bursaries-seta.html">SETA Bursaries</a>
+        <a href="academy.html">Career Academy</a>
+        <a href="aiedge.html">AI Edge Tools</a>
+        <a href="digitalhustles.html">Digital Hustles</a>
+        <a href="creatoreconomy.html">Creator Economy</a>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="about.html">About Us</a>
+        <a href="myservices.html">Our Services</a>
+        <a href="contact.html">Contact</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Use</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; <span id="footer-year"></span> NextStep Careers SA. Built with care for South Africans. | <a href="sitemap.xml">Sitemap</a></p>
+      <div class="flag-dots-footer" aria-hidden="true">
+        <span style="background:#007A4D"></span><span style="background:#FFB612"></span>
+        <span style="background:#DE3831"></span><span style="background:#FFFFFF"></span>
+        <span style="background:#003366"></span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+
+<!-- ═══════════════════════════════════════════════════════════
+     iOS-STYLE FLOATING DOCK — Enhanced with Kebab Menu
+════════════════════════════════════════════════════════════ -->
+<nav class="floating-dock" aria-label="Quick navigation dock" role="navigation">
+  <div class="dock-container">
+
+    <!-- Home -->
+    <a href="index.html" class="dock-item active" aria-label="Home" aria-current="page">
+      <div class="dock-bubble">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+      </div>
+      <span class="dock-label">Home</span>
+    </a>
+
+    <!-- Hustles — dedicated page -->
+    <a href="digitalhustles.html" class="dock-item" aria-label="Digital Hustles page">
+      <div class="dock-bubble">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+      </div>
+      <span class="dock-label">Hustles</span>
+    </a>
+
+    <!-- AI Edge — dedicated page -->
+    <a href="aiedge.html" class="dock-item" aria-label="AI Edge tools page">
+      <div class="dock-bubble">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+      </div>
+      <span class="dock-label">AI Edge</span>
+    </a>
+
+    <!-- REQUEST CV DRAFT — VIP highlighted dock item -->
+    <a href="myservices.html" class="dock-item dock-vip" aria-label="Request a CV Draft from our services">
+      <div class="dock-bubble">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+      </div>
+      <span class="dock-label">CV Draft</span>
+    </a>
+
+    <!-- Creators — dedicated page -->
+    <a href="creatoreconomy.html" class="dock-item" aria-label="Creator Economy guide page">
+      <div class="dock-bubble">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 7l-7 5 7 5V7z"/><rect x="1" y="5" width="15" height="14" rx="2" ry="2"/></svg>
+      </div>
+      <span class="dock-label">Creators</span>
+    </a>
+
+    <!-- Sectors -->
+    <a href="sectors.html" class="dock-item" aria-label="Browse all job sectors">
+      <div class="dock-bubble">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+      </div>
+      <span class="dock-label">Sectors</span>
+    </a>
+
+    <div class="dock-sep" aria-hidden="true"></div>
+
+    <!-- 3-dot Kebab Menu -->
+    <div class="dock-kebab" id="kebabBtn" role="button" tabindex="0"
+         aria-label="More navigation options" aria-expanded="false" aria-haspopup="true">
+      <div class="kebab-dots" aria-hidden="true">
+        <div class="kd"></div><div class="kd"></div><div class="kd"></div>
+      </div>
+
+      <div class="kebab-dropdown" id="kebabMenu" role="menu" aria-label="Additional pages">
+        <a href="academy.html"         class="kd-item" role="menuitem"><span class="ki"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg></span> Career Academy</a>
+        <a href="aiedge.html"          class="kd-item" role="menuitem"><span class="ki"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></span> AI Edge Tools</a>
+        <a href="digitalhustles.html"  class="kd-item" role="menuitem"><span class="ki"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></span> Digital Hustles</a>
+        <a href="creatoreconomy.html"  class="kd-item" role="menuitem"><span class="ki"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 7l-7 5 7 5V7z"/><rect x="1" y="5" width="15" height="14" rx="2" ry="2"/></svg></span> Creator Economy</a>
+        <div class="kd-sep" role="separator"></div>
+        <a href="learnerships.html"          class="kd-item" role="menuitem"><span class="ki"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 11 12 14 22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></span> Learnerships 2026</a>
+        <a href="bursaries.html"             class="kd-item" role="menuitem"><span class="ki"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg></span> All Bursaries</a>
+        <a href="bursaries-nsfas.html"       class="kd-item" role="menuitem"><span class="ki"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg></span> NSFAS Bursaries</a>
+        <a href="bursaries-corporate.html"   class="kd-item" role="menuitem"><span class="ki"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg></span> Corporate Bursaries</a>
+        <a href="bursaries-government.html"  class="kd-item" role="menuitem"><span class="ki"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="22" x2="21" y2="22"/><line x1="6" y1="18" x2="6" y2="11"/><line x1="10" y1="18" x2="10" y2="11"/><line x1="14" y1="18" x2="14" y2="11"/><line x1="18" y1="18" x2="18" y2="11"/><polygon points="12 2 20 7 4 7"/></svg></span> Government Bursaries</a>
+        <a href="bursaries-seta.html"        class="kd-item" role="menuitem"><span class="ki"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89L17 22l-5-3-5 3 1.523-9.11"/></svg></span> SETA Bursaries</a>
+        <div class="kd-sep" role="separator"></div>
+        <a href="government-jobs.html"       class="kd-item" role="menuitem"><span class="ki"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="22" x2="21" y2="22"/><line x1="6" y1="18" x2="6" y2="11"/><line x1="10" y1="18" x2="10" y2="11"/><line x1="14" y1="18" x2="14" y2="11"/><line x1="18" y1="18" x2="18" y2="11"/><polygon points="12 2 20 7 4 7"/></svg></span> Government Jobs</a>
+        <a href="tech-jobs.html"             class="kd-item" role="menuitem"><span class="ki"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg></span> Tech &amp; ICT Jobs</a>
+        <a href="finance-jobs.html"          class="kd-item" role="menuitem"><span class="ki"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="4" width="22" height="16" rx="2" ry="2"/><line x1="1" y1="10" x2="23" y2="10"/></svg></span> Finance Jobs</a>
+        <a href="healthcare-jobs.html"       class="kd-item" role="menuitem"><span class="ki"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg></span> Healthcare Jobs</a>
+        <a href="logistics-jobs.html"        class="kd-item" role="menuitem"><span class="ki"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg></span> Logistics Jobs</a>
+        <a href="sector-guides.html"         class="kd-item" role="menuitem"><span class="ki"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 10h16M4 14h16M4 18h16"/></svg></span> Sector Guides</a>
+        <div class="kd-sep" role="separator"></div>
+        <a href="myservices.html"            class="kd-item" role="menuitem"><span class="ki"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></span> Our Services</a>
+        <a href="about.html"                 class="kd-item" role="menuitem"><span class="ki"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg></span> About Us</a>
+        <a href="contact.html"               class="kd-item" role="menuitem"><span class="ki"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></span> Contact</a>
+      </div>
+    </div>
+
+  </div>
+</nav>
+
+
+<!-- ═══════════════════════════════════════════════════════════
+     JAVASCRIPT — All internal, no dependencies
+════════════════════════════════════════════════════════════ -->
+<script>
+  'use strict';
+
+  /* ─── CONFIG ─── */
+  const CONFIG = {
+    API_BASE:      'https://api.nextstepcareers.co.za',
+    JOBS_ENDPOINT: '/v1/jobs/latest',
+    JOBS_LIMIT:    6,
+  };
+
+  /* ─── FOOTER YEAR ─── */
+  document.getElementById('footer-year').textContent = new Date().getFullYear();
+
+  /* ─── LIGHT / DARK MODE ─── */
+  const html = document.documentElement;
+  const themeToggle = document.getElementById('themeToggle');
+
+  // Restore saved preference or respect OS preference
+  (function initTheme() {
+    const saved = localStorage.getItem('ns-theme');
+    if (saved) {
+      html.setAttribute('data-theme', saved);
+    } else if (window.matchMedia('(prefers-color-scheme: dark)').matches) {
+      html.setAttribute('data-theme', 'dark');
+    }
+  })();
+
+  themeToggle.addEventListener('click', () => {
+    const current = html.getAttribute('data-theme');
+    const next = current === 'dark' ? 'light' : 'dark';
+    html.setAttribute('data-theme', next);
+    localStorage.setItem('ns-theme', next);
+  });
+
+  // Also track OS preference changes
+  window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', e => {
+    if (!localStorage.getItem('ns-theme')) {
+      html.setAttribute('data-theme', e.matches ? 'dark' : 'light');
+    }
+  });
+
+  /* ─── SEARCH HANDLER ─── */
+  function handleSearch(event) {
+    event.preventDefault();
+    const q        = document.getElementById('search-input').value.trim();
+    const province = document.getElementById('province-select').value;
+    const params   = new URLSearchParams();
+    if (q)        params.set('q', q);
+    if (province) params.set('province', province);
+    window.location.href = `sectors.html?${params.toString()}`;
+  }
+
+  /* ─── COPY AI PROMPT ─── */
+  function copyPrompt(btn) {
+    const promptEl = btn.closest('.pc-prompt');
+    const text = promptEl.textContent.replace(/^>\s*/, '').replace(/Copy$/, '').trim();
+    navigator.clipboard.writeText(text).then(() => {
+      const orig = btn.textContent;
+      btn.textContent = '✓ Done';
+      btn.style.color = 'var(--green)';
+      btn.style.borderColor = 'var(--green)';
+      setTimeout(() => {
+        btn.textContent = orig;
+        btn.style.color = '';
+        btn.style.borderColor = '';
+      }, 2000);
+    }).catch(() => {
+      btn.textContent = '✗ Error';
+      setTimeout(() => btn.textContent = 'Copy', 2000);
+    });
+  }
+
+  /* ─── KEBAB MENU ─── */
+  const kebabBtn  = document.getElementById('kebabBtn');
+  const kebabMenu = document.getElementById('kebabMenu');
+
+  kebabBtn.addEventListener('click', e => {
+    e.stopPropagation();
+    const isOpen = kebabMenu.classList.toggle('open');
+    kebabBtn.setAttribute('aria-expanded', isOpen);
+  });
+
+  kebabBtn.addEventListener('keydown', e => {
+    if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); kebabBtn.click(); }
+    if (e.key === 'Escape') { kebabMenu.classList.remove('open'); kebabBtn.setAttribute('aria-expanded', 'false'); }
+  });
+
+  document.addEventListener('click', () => {
+    kebabMenu.classList.remove('open');
+    kebabBtn.setAttribute('aria-expanded', 'false');
+  });
+
+  /* ─── DOCK ACTIVE STATE ─── */
+  const dockItems = document.querySelectorAll('.dock-item:not(.dock-vip)');
+  dockItems.forEach(item => {
+    item.addEventListener('click', function() {
+      dockItems.forEach(i => i.classList.remove('active'));
+      this.classList.add('active');
+    });
+  });
+
+  /* ─── DOCK SCROLL SPY (highlights active section in dock) ─── */
+  const sectionIds = ['hustles', 'ai-edge', 'creator-economy', 'latest-jobs'];
+  const dockMap = {
+    'hustles':         '[href="#hustles"]',
+    'ai-edge':         '[href="#ai-edge"]',
+    'creator-economy': '[href="#creator-economy"]',
+    'latest-jobs':     '[href="sectors.html"]',
+  };
+  const scrollSpy = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        dockItems.forEach(i => i.classList.remove('active'));
+        const sel = dockMap[entry.target.id];
+        if (sel) { const el = document.querySelector(`.dock-item${sel}`); if (el) el.classList.add('active'); }
+      }
+    });
+  }, { rootMargin: '-40% 0px -55% 0px' });
+
+  sectionIds.forEach(id => {
+    const el = document.getElementById(id);
+    if (el) scrollSpy.observe(el);
+  });
+
+  /* ─── FETCH LATEST JOBS ─── */
+  async function fetchLatestJobs() {
+    const loadingEl   = document.getElementById('jobs-loading');
+    const containerEl = document.getElementById('jobs-container');
+    const errorEl     = document.getElementById('jobs-error');
+
+    loadingEl.style.display = 'flex';
+    containerEl.innerHTML   = '';
+    errorEl.classList.remove('visible');
+
+    try {
+      const url = `${CONFIG.API_BASE}${CONFIG.JOBS_ENDPOINT}?limit=${CONFIG.JOBS_LIMIT}`;
+      const response = await fetch(url, {
+        method: 'GET',
+        headers: { 'Accept': 'application/json', 'X-Portal': 'nextstepcareers-za' }
+      });
+      if (!response.ok) throw new Error(`HTTP ${response.status}`);
+      const data = await response.json();
+      loadingEl.style.display = 'none';
+      if (!data.jobs || data.jobs.length === 0) throw new Error('No jobs returned');
+      if (data.total) document.getElementById('stat-jobs').textContent = Number(data.total).toLocaleString('en-ZA') + '+';
+      data.jobs.forEach((job, i) => containerEl.insertAdjacentHTML('beforeend', buildJobCard(job, i)));
+    } catch (err) {
+      console.warn('[NextStep] Jobs API error:', err.message);
+      loadingEl.style.display = 'none';
+      getDemoJobs().forEach((job, i) => containerEl.insertAdjacentHTML('beforeend', buildJobCard(job, i)));
+    }
+  }
+
+  const JOB_ICONS = {
+    gov:      `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="22" x2="21" y2="22"/><line x1="6" y1="18" x2="6" y2="11"/><line x1="10" y1="18" x2="10" y2="11"/><line x1="14" y1="18" x2="14" y2="11"/><line x1="18" y1="18" x2="18" y2="11"/><polygon points="12 2 20 7 4 7"/></svg>`,
+    retail:   `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>`,
+    tech:     `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>`,
+    logistics:`<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>`,
+    health:   `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>`,
+    finance:  `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>`,
+    default:  `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>`,
+  };
+
+  /* ─── BUILD JOB CARD ─── */
+  function buildJobCard(job, index) {
+    const delay = index * 0.07;
+    const tagHTML = [
+      job.is_government ? '<span class="tag tag-gov">Government</span>' : '',
+      job.is_new        ? '<span class="tag tag-new">New</span>'        : '',
+      job.is_hot        ? '<span class="tag tag-hot">Hot</span>'        : '',
+      job.type ? `<span class="tag">${esc(job.type)}</span>` : '',
+      ...(job.tags || []).map(t => `<span class="tag">${esc(t)}</span>`)
+    ].filter(Boolean).join('');
+
+    const iconKey = job.logo_emoji && JOB_ICONS[job.logo_emoji] ? job.logo_emoji : 'default';
+    const iconSvg = JOB_ICONS[iconKey];
+
+    return `
+      <article class="job-card" style="animation-delay:${delay}s"
+        onclick="window.location.href='${job.url || 'sectors.html'}'"
+        role="listitem" aria-label="${esc(job.title)} at ${esc(job.company)}">
+        <div class="job-logo" aria-hidden="true">${iconSvg}</div>
+        <div class="job-info">
+          <div class="job-title">${esc(job.title)}</div>
+          <div class="job-company">${esc(job.company)}</div>
+          <div class="job-tags">${tagHTML}</div>
+        </div>
+        <div class="job-meta">
+          <div class="job-location">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/>
+            </svg>
+            ${esc(job.location || 'South Africa')}
+          </div>
+          <div class="job-posted">${esc(job.posted_ago || 'Recently')}</div>
+          <span class="job-action" aria-hidden="true">Apply →</span>
+        </div>
+      </article>`;
+  }
+
+  /* ─── DEMO JOBS (API fallback) ─── */
+  function getDemoJobs() {
+    return [
+      { title:'Administrative Officer', company:'Department of Public Works', logo_emoji:'gov', location:'Pretoria, GP', type:'Permanent', is_government:true, is_new:true, tags:['matric-ok','entry-level'], posted_ago:'1h ago', url:'job-detail.html?id=demo-1' },
+      { title:'Retail Store Assistant', company:'Shoprite Holdings', logo_emoji:'retail', location:'Cape Town, WC', type:'Full-Time', is_new:true, tags:['retail','no-experience'], posted_ago:'3h ago', url:'job-detail.html?id=demo-2' },
+      { title:'IT Support Technician', company:'Vodacom South Africa', logo_emoji:'tech', location:'Johannesburg, GP', type:'Contract', is_hot:true, tags:['tech','mict-seta'], posted_ago:'5h ago', url:'job-detail.html?id=demo-3' },
+      { title:'Truck Driver (Code 14)', company:'Imperial Logistics', logo_emoji:'logistics', location:'Durban, KZN', type:'Full-Time', tags:['logistics','code-14'], posted_ago:'8h ago', url:'job-detail.html?id=demo-4' },
+      { title:'Nursing Assistant', company:'Western Cape DOH', logo_emoji:'health', location:'George, WC', type:'Permanent', is_government:true, tags:['healthcare','ancap'], posted_ago:'12h ago', url:'job-detail.html?id=demo-5' },
+      { title:'Graduate Trainee — Finance', company:'Standard Bank Group', logo_emoji:'finance', location:'Sandton, GP', type:'Graduate', is_hot:true, tags:['finance','b-com','graduate'], posted_ago:'1d ago', url:'job-detail.html?id=demo-6' }
+    ];
+  }
+
+  /* ─── HTML ESCAPE HELPER ─── */
+  function esc(str) {
+    if (!str) return '';
+    return String(str).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+  }
+
+  /* ─── INIT ─── */
+  document.addEventListener('DOMContentLoaded', fetchLatestJobs);
+</script>
+
+</body>
+</html>
