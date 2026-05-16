@@ -17,6 +17,11 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700&family=IBM+Plex+Sans:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
 
+  <!-- Lucide icons -->
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js" defer></script>
+  <!-- Shared NextStep enhancement layer -->
+  <link rel="stylesheet" href="assets/nextstep.css"/>
+
   <!-- AdSense (fill in your Publisher ID) -->
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXXX" crossorigin="anonymous"></script>
 
@@ -97,6 +102,23 @@
       white-space: nowrap;
     }
     .btn-header:hover { background: var(--green-dark); text-decoration: none; }
+
+    /* Desktop nav (mirrors index/aiedge style) */
+    .desktop-nav { display: none; }
+    @media (min-width: 768px) {
+      .desktop-nav {
+        display: flex; align-items: center; gap: 1px;
+        background: var(--surface); border: 1px solid var(--border);
+        border-radius: 12px; padding: 4px;
+      }
+      .desktop-nav a {
+        font-size: 0.8rem; font-weight: 500; color: var(--slate);
+        padding: 6px 12px; border-radius: 9px; white-space: nowrap;
+        transition: color 0.18s var(--ease), background 0.18s var(--ease);
+      }
+      .desktop-nav a:hover { color: var(--green); background: var(--white); text-decoration: none; }
+      .desktop-nav a.active { color: var(--green); background: var(--white); font-weight: 700; box-shadow: var(--shadow-sm); }
+    }
 
     /* ── PAGE HERO ── */
     .page-hero {
@@ -398,7 +420,18 @@
         <span>South Africa's Career Portal</span>
       </div>
     </a>
-    <a href="sectors.html" class="btn-header">Browse All Jobs</a>
+    <nav class="desktop-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="sectors.html" class="active">Jobs</a>
+      <a href="learnerships.html">Learnerships</a>
+      <a href="bursaries.html">Bursaries</a>
+      <a href="aiedge.html">AI Edge</a>
+      <a href="digitalhustles.html">Hustles</a>
+      <a href="creatoreconomy.html">Creators</a>
+      <a href="academy.html">Academy</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <a href="myservices.html" class="btn-header">Request CV Draft</a>
   </div>
 </header>
 
@@ -1100,5 +1133,8 @@
 
   articles.forEach(a => observer.observe(a));
 </script>
+
+<!-- Shared NextStep enhancement layer -->
+<script src="assets/nextstep.js" defer></script>
 </body>
 </html>
